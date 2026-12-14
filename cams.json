@@ -10,6 +10,29 @@
   "channelId": "UCsy6UOjk8q7Ajq9yQ7iDAbA"
  },
  {
+  "id": "seoul-plaza",
+  "city": "서울",
+  "country": "KR",
+  "place": "서울광장 스케이트장·트리 (서울시 공식)",
+  "lat": 37.5657,
+  "lon": 126.978,
+  "videoId": "kXBzruPvoUk",
+  "channelId": null,
+  "square": true
+ },
+ {
+  "id": "gwanghwamun",
+  "type": "link",
+  "city": "서울",
+  "country": "KR",
+  "place": "광화문광장 (마켓·불빛 보기)",
+  "lat": 37.5725,
+  "lon": 126.9769,
+  "pageUrl": "https://tv.seoul.go.kr/onair/seoul24.do",
+  "source": "서울시 라이브서울",
+  "square": true
+ },
+ {
   "id": "sapporo-odori",
   "city": "삿포로",
   "country": "JP",
