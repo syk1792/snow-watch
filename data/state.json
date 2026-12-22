@@ -13,7 +13,7 @@
    "reason": null,
    "suspectWords": [],
    "camId": "jena",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "eger": {
    "videoId": "HKVZx5EdnIs",
@@ -23,12 +23,12 @@
    "channelId": "UCMvAap1Jacyg-4bqYKDlmtw",
    "startTimestamp": "2026-04-01T13:29:51Z",
    "endTimestamp": null,
-   "watching": "1",
+   "watching": "2",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "eger",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "oudenaarde": {
    "videoId": "TTrzSdVej30",
@@ -38,12 +38,12 @@
    "channelId": "UCPH1SsIWbdm59B0YVoqw8gQ",
    "startTimestamp": "2024-01-22T15:56:37Z",
    "endTimestamp": null,
-   "watching": null,
+   "watching": "2",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "oudenaarde",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "leavenworth": {
    "videoId": "XjhxRZEm638",
@@ -53,12 +53,12 @@
    "channelId": "UCza48nR27_AEYbIbwMCOoFQ",
    "startTimestamp": "2023-01-09T19:23:28Z",
    "endTimestamp": null,
-   "watching": "25",
+   "watching": "8",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "leavenworth",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "leavenworth-kk": {
    "videoId": "TmtVbezZaqg",
@@ -68,12 +68,12 @@
    "channelId": "UCza48nR27_AEYbIbwMCOoFQ",
    "startTimestamp": "2020-11-18T23:53:50Z",
    "endTimestamp": null,
-   "watching": "285",
+   "watching": "119",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "leavenworth-kk",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "rovaniemi-walk": {
    "videoId": "quAzBLGq43M",
@@ -91,21 +91,21 @@
     "ambience"
    ],
    "camId": "rovaniemi-walk",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "vienna-rathaus": {
    "camId": "vienna-rathaus",
    "status": "fresh",
-   "takenAt": "2026-12-22T01:41:50+00:00",
-   "checkedAt": "2026-12-22T01:48:06+00:00",
-   "loggedAt": "2026-12-22T01:48:06+00:00"
+   "takenAt": "2026-12-22T07:42:03+00:00",
+   "checkedAt": "2026-12-22T08:01:56+00:00",
+   "loggedAt": "2026-12-22T08:01:56+00:00"
   },
   "dresden": {
    "camId": "dresden",
    "status": "fresh",
-   "takenAt": "2026-12-22T01:43:06+00:00",
-   "checkedAt": "2026-12-22T01:48:06+00:00",
-   "loggedAt": "2026-12-22T01:48:06+00:00"
+   "takenAt": "2026-12-22T07:43:18+00:00",
+   "checkedAt": "2026-12-22T08:01:56+00:00",
+   "loggedAt": "2026-12-22T08:01:56+00:00"
   },
   "seoul-gyeongbok": {
    "videoId": "IcTMxC_k57A",
@@ -115,12 +115,12 @@
    "channelId": "UCsy6UOjk8q7Ajq9yQ7iDAbA",
    "startTimestamp": "2026-10-21T08:22:02Z",
    "endTimestamp": null,
-   "watching": "53",
+   "watching": "46",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "seoul-gyeongbok",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "sapporo-odori": {
    "videoId": "RBHsITnIoI0",
@@ -130,12 +130,12 @@
    "channelId": "UCaHr0a1x8zmQ1dxanCeuesA",
    "startTimestamp": "2025-09-01T08:35:21Z",
    "endTimestamp": null,
-   "watching": "4",
+   "watching": "5",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "sapporo-odori",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "kusatsu": {
    "videoId": "caahuMvVxsw",
@@ -145,12 +145,12 @@
    "channelId": "UCbLm5pG7JURHymVMcISf6_g",
    "startTimestamp": "2026-10-28T05:59:28Z",
    "endTimestamp": null,
-   "watching": "130",
+   "watching": "175",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "kusatsu",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "rovaniemi": {
    "videoId": "Cp4RRAEgpeU",
@@ -158,7 +158,7 @@
    "title": "",
    "reason": "영상을 찾을 수 없음",
    "camId": "rovaniemi",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "levi": {
    "videoId": "EmoTKMm5sDI",
@@ -168,12 +168,12 @@
    "channelId": "UC5uIaptUbZap8eF6BlpxohA",
    "startTimestamp": "2025-08-05T08:20:59Z",
    "endTimestamp": null,
-   "watching": null,
+   "watching": "3",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "levi",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "turku": {
    "videoId": "KLQLeZ9vjt4",
@@ -183,12 +183,12 @@
    "channelId": "UCPvs-mrFpJ5MYV6FeAtvc-w",
    "startTimestamp": "2026-03-10T13:27:31Z",
    "endTimestamp": null,
-   "watching": "7",
+   "watching": "16",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "turku",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "joensuu": {
    "videoId": "yA4aFD0AjDs",
@@ -198,12 +198,12 @@
    "channelId": "UCM6yIC4xZRwnLoqa3O2LQNA",
    "startTimestamp": "2020-02-19T06:51:32Z",
    "endTimestamp": null,
-   "watching": "2",
+   "watching": "16",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "joensuu",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "munich": {
    "videoId": "VAS9A0LRGHA",
@@ -213,12 +213,12 @@
    "channelId": "UCg-GhKaU1CWgN90z4o3Xq4w",
    "startTimestamp": "2026-10-12T05:44:39Z",
    "endTimestamp": null,
-   "watching": "19",
+   "watching": "29",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "munich",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "cologne": {
    "videoId": "u3pwYYYeDKE",
@@ -233,7 +233,7 @@
    "reason": null,
    "suspectWords": [],
    "camId": "cologne",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "bremen": {
    "videoId": "SsyiWrkUjy4",
@@ -243,12 +243,12 @@
    "channelId": "UCwoFc3WD54Kz67h99GauhUA",
    "startTimestamp": "2025-08-29T09:55:37Z",
    "endTimestamp": null,
-   "watching": null,
+   "watching": "2",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "bremen",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "hildesheim": {
    "videoId": "671yJ4jELFg",
@@ -258,12 +258,12 @@
    "channelId": "UCaBnz71URU0bZ7nO2qsexfQ",
    "startTimestamp": "2026-04-14T14:50:15Z",
    "endTimestamp": null,
-   "watching": null,
+   "watching": "5",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "hildesheim",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "sint-niklaas": {
    "videoId": "7gOLLJGudNo",
@@ -273,12 +273,12 @@
    "channelId": "UCAFBsuz-BuuSGW4qmMv4suQ",
    "startTimestamp": "2025-07-16T08:00:37Z",
    "endTimestamp": null,
-   "watching": "4",
+   "watching": "5",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "sint-niklaas",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "sittard": {
    "videoId": "GvPyyntKyCY",
@@ -288,12 +288,12 @@
    "channelId": "UCLY9p4l5JT4U0RyxaCKuqQQ",
    "startTimestamp": "2026-05-22T12:00:08Z",
    "endTimestamp": null,
-   "watching": "2",
+   "watching": "10",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "sittard",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "badenbaden": {
    "videoId": "JBKs0WYlbHQ",
@@ -303,12 +303,12 @@
    "channelId": "UCK_2jzTMkgBMalwh49VFh1Q",
    "startTimestamp": "2022-08-15T09:24:39Z",
    "endTimestamp": null,
-   "watching": "4",
+   "watching": "1",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "badenbaden",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "munster-fr": {
    "videoId": "Uf4RBbIvbFQ",
@@ -316,7 +316,7 @@
    "title": "",
    "reason": "영상을 찾을 수 없음",
    "camId": "munster-fr",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "basel": {
    "videoId": "jtLh8BdmHUU",
@@ -326,12 +326,12 @@
    "channelId": "UC9SBZ5xzzCRj5HOTcP4z1iA",
    "startTimestamp": "2020-06-22T08:38:41Z",
    "endTimestamp": null,
-   "watching": "7",
+   "watching": "3",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "basel",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "luzern": {
    "videoId": "QIt1FaDMnQc",
@@ -341,12 +341,12 @@
    "channelId": "UCPXrtNyzerjndFhzPyJD7vA",
    "startTimestamp": "2023-06-11T14:05:27Z",
    "endTimestamp": null,
-   "watching": "10",
+   "watching": "18",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "luzern",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "stmoritz": {
    "videoId": "9b5evZuY47c",
@@ -356,12 +356,12 @@
    "channelId": "UCq6KD9VBqDc2D6VYJzz7ajw",
    "startTimestamp": "2026-07-29T07:59:52Z",
    "endTimestamp": null,
-   "watching": "5",
+   "watching": "19",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "stmoritz",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "prague": {
    "videoId": "kvYMIaXclIE",
@@ -371,12 +371,12 @@
    "channelId": "UCs8QCDKYww0gFmZkJ3JHiBQ",
    "startTimestamp": "2026-09-30T07:45:31Z",
    "endTimestamp": null,
-   "watching": "3",
+   "watching": "8",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "prague",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "kranjska": {
    "videoId": "-Huu1iNTpfk",
@@ -386,12 +386,12 @@
    "channelId": "UC8V1W5qNE8s3vgQWEQHpsKQ",
    "startTimestamp": "2025-06-24T07:05:16Z",
    "endTimestamp": null,
-   "watching": "4",
+   "watching": "3",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "kranjska",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "amsterdam": {
    "videoId": "Gd9d4q6WvUY",
@@ -401,12 +401,12 @@
    "channelId": "UCWsoep0hJKhGbYosMeQIyXA",
    "startTimestamp": "2024-01-11T14:12:34Z",
    "endTimestamp": null,
-   "watching": "42",
+   "watching": "82",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "amsterdam",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "groningen": {
    "videoId": "ZjfFGJlkjmE",
@@ -416,12 +416,12 @@
    "channelId": "UCoGAnM2Ek-KVDEQiyuN_XGg",
    "startTimestamp": "2020-06-03T13:27:47Z",
    "endTimestamp": null,
-   "watching": "8",
+   "watching": "18",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "groningen",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "tallinn": {
    "videoId": "VhVgZi2lGv0",
@@ -431,12 +431,12 @@
    "channelId": "UCQVre66peaZxhdvfIE1Ahxw",
    "startTimestamp": "2023-11-22T11:17:00Z",
    "endTimestamp": null,
-   "watching": "6",
+   "watching": "7",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "tallinn",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "dublin": {
    "videoId": "3nyPER2kzqk",
@@ -446,12 +446,12 @@
    "channelId": "UC6qrG3W8SMK0jior2olka3g",
    "startTimestamp": "2026-02-28T12:32:37Z",
    "endTimestamp": null,
-   "watching": "229",
+   "watching": "177",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "dublin",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "jackson": {
    "videoId": "DoUOrTJbIu4",
@@ -466,7 +466,7 @@
    "reason": null,
    "suspectWords": [],
    "camId": "jackson",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "newburyport": {
    "videoId": "VsuSbXPN93o",
@@ -476,12 +476,12 @@
    "channelId": "UCvB8asb1Wbc-Mur7oIZ3TxA",
    "startTimestamp": "2023-07-19T18:21:13Z",
    "endTimestamp": null,
-   "watching": "18",
+   "watching": "12",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "newburyport",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "whistler": {
    "videoId": "IEhDUXECe_k",
@@ -491,12 +491,12 @@
    "channelId": "UCtUyw9nTFtCCg-RPA4c8cDg",
    "startTimestamp": "2024-04-28T23:29:28Z",
    "endTimestamp": null,
-   "watching": "17",
+   "watching": "4",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "whistler",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "canmore": {
    "videoId": "_0wPODlF9wU",
@@ -506,12 +506,12 @@
    "channelId": "UCSB3xOs0FgIW0uqKTqoXqhg",
    "startTimestamp": "2024-03-07T18:39:00Z",
    "endTimestamp": null,
-   "watching": "52",
+   "watching": "27",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "canmore",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "collingwood": {
    "videoId": "EPKWu223XEg",
@@ -521,12 +521,12 @@
    "channelId": "UCY8S0Pa6lQKzvlrY87ki6sQ",
    "startTimestamp": "2020-10-14T13:02:08Z",
    "endTimestamp": null,
-   "watching": "5",
+   "watching": "6",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "collingwood",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "nyc": {
    "videoId": "VGnFLdQW39A",
@@ -536,12 +536,12 @@
    "channelId": "UCIjSUWHWp6KohfnR5OQTXnQ",
    "startTimestamp": "2025-09-29T20:19:32Z",
    "endTimestamp": null,
-   "watching": "51",
+   "watching": "53",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "nyc",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "bryant-park": {
    "videoId": "huYIgYbYQgM",
@@ -551,12 +551,12 @@
    "channelId": "UC6AlfoRUeH4B1an_R5YSSTw",
    "startTimestamp": "2026-10-28T15:21:38Z",
    "endTimestamp": null,
-   "watching": "292",
+   "watching": "77",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "bryant-park",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "worldcam-relay": {
    "videoId": "HuP9HDzVJi8",
@@ -566,7 +566,7 @@
    "channelId": "UCNrGOnduIS9BXIRmDcHasZA",
    "startTimestamp": "2026-10-18T23:27:39Z",
    "endTimestamp": null,
-   "watching": "1896",
+   "watching": "1028",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [
@@ -574,7 +574,7 @@
     "relax"
    ],
    "camId": "worldcam-relay",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "trap-paris": {
    "videoId": "lBmk_v-mLp4",
@@ -591,7 +591,7 @@
     "walk"
    ],
    "camId": "trap-paris",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "boyne-city": {
    "videoId": "44PAH-xI-uM",
@@ -606,7 +606,7 @@
    "reason": null,
    "suspectWords": [],
    "camId": "boyne-city",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "sturgis": {
    "videoId": "uu82CI54eJU",
@@ -616,12 +616,12 @@
    "channelId": "UCTkxSTO0A1d5_6_Nc4sVYtg",
    "startTimestamp": "2024-11-04T17:44:21Z",
    "endTimestamp": null,
-   "watching": "18",
+   "watching": "15",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "sturgis",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "gramado": {
    "videoId": "0tMTEejJwhc",
@@ -631,12 +631,12 @@
    "channelId": "UClkczhHdkCogS9eXg2E5s0w",
    "startTimestamp": "2026-10-13T14:32:24Z",
    "endTimestamp": null,
-   "watching": "8",
+   "watching": null,
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "gramado",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   },
   "seoul-plaza": {
    "videoId": "kXBzruPvoUk",
@@ -646,380 +646,380 @@
    "channelId": "UCZUPZW5idAxYp-Asj__lVAA",
    "startTimestamp": "2026-11-02T08:04:38Z",
    "endTimestamp": null,
-   "watching": "6",
+   "watching": "7",
    "playableInEmbed": true,
    "reason": null,
    "suspectWords": [],
    "camId": "seoul-plaza",
-   "checkedAt": "2026-12-22T01:48:01+00:00"
+   "checkedAt": "2026-12-22T08:01:49+00:00"
   }
  },
  "weather": {
   "seoul-gyeongbok": {
-   "t": 0.5,
-   "code": 1,
+   "t": 4.9,
+   "code": 0,
    "isDay": 1,
    "snowfall": 0,
    "depth": 0,
    "precip": 0,
    "rain": 0,
    "utcOffset": 32400,
-   "fetchedAt": "2026-12-22T01:48:02+00:00"
+   "fetchedAt": "2026-12-22T08:01:49+00:00"
   },
   "sapporo-odori": {
-   "t": -2.4,
-   "code": 3,
-   "isDay": 1,
+   "t": -3.9,
+   "code": 0,
+   "isDay": 0,
    "snowfall": 0,
    "depth": 0.26,
    "precip": 0,
    "rain": 0,
    "utcOffset": 32400,
-   "fetchedAt": "2026-12-22T01:48:02+00:00"
+   "fetchedAt": "2026-12-22T08:01:49+00:00"
   },
   "kusatsu": {
-   "t": 0.5,
+   "t": -2.1,
    "code": 0,
-   "isDay": 1,
+   "isDay": 0,
    "snowfall": 0,
-   "depth": 0.22,
+   "depth": 0.21,
    "precip": 0,
    "rain": 0,
    "utcOffset": 32400,
-   "fetchedAt": "2026-12-22T01:48:02+00:00"
+   "fetchedAt": "2026-12-22T08:01:49+00:00"
   },
   "rovaniemi": {
-   "t": 0.1,
-   "code": 51,
+   "t": -1.7,
+   "code": 3,
    "isDay": 0,
    "snowfall": 0,
    "depth": 0.27,
-   "precip": 0.08,
-   "rain": 0.08,
+   "precip": 0,
+   "rain": 0,
    "utcOffset": 7200,
-   "fetchedAt": "2026-12-22T01:48:02+00:00"
+   "fetchedAt": "2026-12-22T08:01:49+00:00"
   },
   "levi": {
-   "t": -0.8,
-   "code": 2,
+   "t": -5.5,
+   "code": 0,
    "isDay": 0,
    "snowfall": 0,
    "depth": 0.29,
    "precip": 0,
    "rain": 0,
    "utcOffset": 7200,
-   "fetchedAt": "2026-12-22T01:48:02+00:00"
+   "fetchedAt": "2026-12-22T08:01:49+00:00"
   },
   "turku": {
-   "t": 3.8,
-   "code": 3,
-   "isDay": 0,
+   "t": 2.3,
+   "code": 51,
+   "isDay": 1,
    "snowfall": 0,
    "depth": 0,
-   "precip": 0,
-   "rain": 0,
+   "precip": 0.03,
+   "rain": 0.03,
    "utcOffset": 7200,
-   "fetchedAt": "2026-12-22T01:48:02+00:00"
+   "fetchedAt": "2026-12-22T08:01:49+00:00"
   },
   "joensuu": {
-   "t": 1.7,
-   "code": 3,
-   "isDay": 0,
+   "t": 2.1,
+   "code": 51,
+   "isDay": 1,
    "snowfall": 0,
-   "depth": 0.14,
-   "precip": 0,
-   "rain": 0,
+   "depth": 0.13,
+   "precip": 0.03,
+   "rain": 0.03,
    "utcOffset": 7200,
-   "fetchedAt": "2026-12-22T01:48:02+00:00"
+   "fetchedAt": "2026-12-22T08:01:49+00:00"
   },
   "munich": {
-   "t": 2.4,
-   "code": 2,
-   "isDay": 0,
+   "t": 0.1,
+   "code": 3,
+   "isDay": 1,
    "snowfall": 0,
    "depth": 0,
    "precip": 0,
    "rain": 0,
    "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:02+00:00"
+   "fetchedAt": "2026-12-22T08:01:49+00:00"
   },
   "vienna-rathaus": {
-   "t": 6.7,
-   "code": 3,
-   "isDay": 0,
-   "snowfall": 0,
-   "depth": 0,
-   "precip": 0,
-   "rain": 0,
-   "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:02+00:00"
-  },
-  "nuremberg": {
-   "t": 4.3,
-   "code": 2,
-   "isDay": 0,
-   "snowfall": 0,
-   "depth": 0,
-   "precip": 0,
-   "rain": 0,
-   "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:02+00:00"
-  },
-  "dresden": {
-   "t": 2.2,
-   "code": 2,
-   "isDay": 0,
-   "snowfall": 0,
-   "depth": 0,
-   "precip": 0,
-   "rain": 0,
-   "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:02+00:00"
-  },
-  "cologne": {
-   "t": 6.3,
-   "code": 3,
-   "isDay": 0,
-   "snowfall": 0,
-   "depth": 0,
-   "precip": 0,
-   "rain": 0,
-   "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:02+00:00"
-  },
-  "bremen": {
-   "t": 5.7,
-   "code": 3,
-   "isDay": 0,
-   "snowfall": 0,
-   "depth": 0,
-   "precip": 0,
-   "rain": 0,
-   "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:02+00:00"
-  },
-  "hildesheim": {
-   "t": 5.6,
-   "code": 3,
-   "isDay": 0,
-   "snowfall": 0,
-   "depth": 0,
-   "precip": 0,
-   "rain": 0,
-   "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:02+00:00"
-  },
-  "sint-niklaas": {
    "t": 6.4,
    "code": 3,
-   "isDay": 0,
+   "isDay": 1,
    "snowfall": 0,
    "depth": 0,
    "precip": 0,
    "rain": 0,
    "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:02+00:00"
+   "fetchedAt": "2026-12-22T08:01:49+00:00"
   },
-  "sittard": {
-   "t": 5.8,
+  "nuremberg": {
+   "t": 3.0,
    "code": 3,
-   "isDay": 0,
+   "isDay": 1,
    "snowfall": 0,
    "depth": 0,
    "precip": 0,
    "rain": 0,
    "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:02+00:00"
+   "fetchedAt": "2026-12-22T08:01:49+00:00"
   },
-  "brussels": {
-   "t": 7.0,
+  "dresden": {
+   "t": 0.0,
+   "code": 45,
+   "isDay": 1,
+   "snowfall": 0,
+   "depth": 0,
+   "precip": 0,
+   "rain": 0,
+   "utcOffset": 3600,
+   "fetchedAt": "2026-12-22T08:01:49+00:00"
+  },
+  "cologne": {
+   "t": 6.4,
    "code": 51,
-   "isDay": 0,
-   "snowfall": 0,
-   "depth": 0,
-   "precip": 0.05,
-   "rain": 0.05,
-   "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:03+00:00"
-  },
-  "prague-ots": {
-   "t": 3.3,
-   "code": 45,
-   "isDay": 0,
-   "snowfall": 0,
-   "depth": 0,
-   "precip": 0,
-   "rain": 0,
-   "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:03+00:00"
-  },
-  "zurich": {
-   "t": 3.6,
-   "code": 0,
-   "isDay": 0,
-   "snowfall": 0,
-   "depth": 0,
-   "precip": 0,
-   "rain": 0,
-   "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:03+00:00"
-  },
-  "jena": {
-   "t": 2.9,
-   "code": 2,
-   "isDay": 0,
-   "snowfall": 0,
-   "depth": 0,
-   "precip": 0,
-   "rain": 0,
-   "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:03+00:00"
-  },
-  "badenbaden": {
-   "t": 2.9,
-   "code": 2,
-   "isDay": 0,
-   "snowfall": 0,
-   "depth": 0,
-   "precip": 0,
-   "rain": 0,
-   "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:03+00:00"
-  },
-  "munster-fr": {
-   "t": 2.3,
-   "code": 3,
-   "isDay": 0,
-   "snowfall": 0,
-   "depth": 0,
-   "precip": 0,
-   "rain": 0,
-   "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:03+00:00"
-  },
-  "basel": {
-   "t": 4.5,
-   "code": 3,
-   "isDay": 0,
-   "snowfall": 0,
-   "depth": 0,
-   "precip": 0,
-   "rain": 0,
-   "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:03+00:00"
-  },
-  "luzern": {
-   "t": 1.0,
-   "code": 45,
-   "isDay": 0,
-   "snowfall": 0,
-   "depth": 0,
-   "precip": 0,
-   "rain": 0,
-   "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:03+00:00"
-  },
-  "stmoritz": {
-   "t": -8.1,
-   "code": 1,
-   "isDay": 0,
-   "snowfall": 0,
-   "depth": 0.46,
-   "precip": 0,
-   "rain": 0,
-   "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:03+00:00"
-  },
-  "prague": {
-   "t": 3.4,
-   "code": 45,
-   "isDay": 0,
-   "snowfall": 0,
-   "depth": 0,
-   "precip": 0,
-   "rain": 0,
-   "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:03+00:00"
-  },
-  "eger": {
-   "t": 7.8,
-   "code": 53,
-   "isDay": 0,
-   "snowfall": 0,
-   "depth": 0,
-   "precip": 0.18,
-   "rain": 0.18,
-   "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:03+00:00"
-  },
-  "kranjska": {
-   "t": 2.0,
-   "code": 3,
-   "isDay": 0,
-   "snowfall": 0,
-   "depth": 0.03,
-   "precip": 0,
-   "rain": 0,
-   "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:03+00:00"
-  },
-  "oudenaarde": {
-   "t": 6.9,
-   "code": 3,
-   "isDay": 0,
-   "snowfall": 0,
-   "depth": 0,
-   "precip": 0,
-   "rain": 0,
-   "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:03+00:00"
-  },
-  "amsterdam": {
-   "t": 6.5,
-   "code": 51,
-   "isDay": 0,
+   "isDay": 1,
    "snowfall": 0,
    "depth": 0,
    "precip": 0.03,
    "rain": 0.03,
    "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:03+00:00"
+   "fetchedAt": "2026-12-22T08:01:49+00:00"
   },
-  "groningen": {
-   "t": 6.5,
+  "bremen": {
+   "t": 4.4,
    "code": 3,
-   "isDay": 0,
+   "isDay": 1,
    "snowfall": 0,
    "depth": 0,
    "precip": 0,
    "rain": 0,
    "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:03+00:00"
+   "fetchedAt": "2026-12-22T08:01:49+00:00"
+  },
+  "hildesheim": {
+   "t": 5.5,
+   "code": 3,
+   "isDay": 1,
+   "snowfall": 0,
+   "depth": 0,
+   "precip": 0,
+   "rain": 0,
+   "utcOffset": 3600,
+   "fetchedAt": "2026-12-22T08:01:49+00:00"
+  },
+  "sint-niklaas": {
+   "t": 6.8,
+   "code": 51,
+   "isDay": 1,
+   "snowfall": 0,
+   "depth": 0,
+   "precip": 0.03,
+   "rain": 0.03,
+   "utcOffset": 3600,
+   "fetchedAt": "2026-12-22T08:01:49+00:00"
+  },
+  "sittard": {
+   "t": 6.3,
+   "code": 3,
+   "isDay": 1,
+   "snowfall": 0,
+   "depth": 0,
+   "precip": 0,
+   "rain": 0,
+   "utcOffset": 3600,
+   "fetchedAt": "2026-12-22T08:01:49+00:00"
+  },
+  "brussels": {
+   "t": 7.4,
+   "code": 51,
+   "isDay": 1,
+   "snowfall": 0,
+   "depth": 0,
+   "precip": 0.03,
+   "rain": 0.03,
+   "utcOffset": 3600,
+   "fetchedAt": "2026-12-22T08:01:51+00:00"
+  },
+  "prague-ots": {
+   "t": 3.1,
+   "code": 3,
+   "isDay": 1,
+   "snowfall": 0,
+   "depth": 0,
+   "precip": 0,
+   "rain": 0,
+   "utcOffset": 3600,
+   "fetchedAt": "2026-12-22T08:01:51+00:00"
+  },
+  "zurich": {
+   "t": 0.2,
+   "code": 45,
+   "isDay": 1,
+   "snowfall": 0,
+   "depth": 0,
+   "precip": 0,
+   "rain": 0,
+   "utcOffset": 3600,
+   "fetchedAt": "2026-12-22T08:01:51+00:00"
+  },
+  "jena": {
+   "t": 1.7,
+   "code": 2,
+   "isDay": 1,
+   "snowfall": 0,
+   "depth": 0,
+   "precip": 0,
+   "rain": 0,
+   "utcOffset": 3600,
+   "fetchedAt": "2026-12-22T08:01:51+00:00"
+  },
+  "badenbaden": {
+   "t": 0.8,
+   "code": 3,
+   "isDay": 1,
+   "snowfall": 0,
+   "depth": 0,
+   "precip": 0,
+   "rain": 0,
+   "utcOffset": 3600,
+   "fetchedAt": "2026-12-22T08:01:51+00:00"
+  },
+  "munster-fr": {
+   "t": 2.3,
+   "code": 61,
+   "isDay": 1,
+   "snowfall": 0,
+   "depth": 0,
+   "precip": 0,
+   "rain": 0,
+   "utcOffset": 3600,
+   "fetchedAt": "2026-12-22T08:01:51+00:00"
+  },
+  "basel": {
+   "t": 3.8,
+   "code": 3,
+   "isDay": 1,
+   "snowfall": 0,
+   "depth": 0,
+   "precip": 0,
+   "rain": 0,
+   "utcOffset": 3600,
+   "fetchedAt": "2026-12-22T08:01:51+00:00"
+  },
+  "luzern": {
+   "t": 0.1,
+   "code": 45,
+   "isDay": 1,
+   "snowfall": 0,
+   "depth": 0,
+   "precip": 0,
+   "rain": 0,
+   "utcOffset": 3600,
+   "fetchedAt": "2026-12-22T08:01:51+00:00"
+  },
+  "stmoritz": {
+   "t": -11.0,
+   "code": 3,
+   "isDay": 1,
+   "snowfall": 0,
+   "depth": 0.45,
+   "precip": 0,
+   "rain": 0,
+   "utcOffset": 3600,
+   "fetchedAt": "2026-12-22T08:01:51+00:00"
+  },
+  "prague": {
+   "t": 3.2,
+   "code": 3,
+   "isDay": 1,
+   "snowfall": 0,
+   "depth": 0,
+   "precip": 0,
+   "rain": 0,
+   "utcOffset": 3600,
+   "fetchedAt": "2026-12-22T08:01:51+00:00"
+  },
+  "eger": {
+   "t": 8.4,
+   "code": 3,
+   "isDay": 1,
+   "snowfall": 0,
+   "depth": 0,
+   "precip": 0,
+   "rain": 0,
+   "utcOffset": 3600,
+   "fetchedAt": "2026-12-22T08:01:51+00:00"
+  },
+  "kranjska": {
+   "t": 1.3,
+   "code": 85,
+   "isDay": 1,
+   "snowfall": 0,
+   "depth": 0.02,
+   "precip": 0,
+   "rain": 0,
+   "utcOffset": 3600,
+   "fetchedAt": "2026-12-22T08:01:51+00:00"
+  },
+  "oudenaarde": {
+   "t": 7.1,
+   "code": 51,
+   "isDay": 1,
+   "snowfall": 0,
+   "depth": 0,
+   "precip": 0.1,
+   "rain": 0.1,
+   "utcOffset": 3600,
+   "fetchedAt": "2026-12-22T08:01:51+00:00"
+  },
+  "amsterdam": {
+   "t": 6.7,
+   "code": 3,
+   "isDay": 1,
+   "snowfall": 0,
+   "depth": 0,
+   "precip": 0,
+   "rain": 0,
+   "utcOffset": 3600,
+   "fetchedAt": "2026-12-22T08:01:51+00:00"
+  },
+  "groningen": {
+   "t": 4.8,
+   "code": 3,
+   "isDay": 1,
+   "snowfall": 0,
+   "depth": 0,
+   "precip": 0,
+   "rain": 0,
+   "utcOffset": 3600,
+   "fetchedAt": "2026-12-22T08:01:51+00:00"
   },
   "tallinn": {
-   "t": 5.9,
+   "t": 5.4,
    "code": 3,
-   "isDay": 0,
+   "isDay": 1,
    "snowfall": 0,
    "depth": 0,
    "precip": 0,
    "rain": 0,
    "utcOffset": 7200,
-   "fetchedAt": "2026-12-22T01:48:03+00:00"
+   "fetchedAt": "2026-12-22T08:01:51+00:00"
   },
   "dublin": {
-   "t": 4.8,
-   "code": 0,
+   "t": 4.1,
+   "code": 2,
    "isDay": 0,
    "snowfall": 0,
    "depth": 0,
    "precip": 0,
    "rain": 0,
    "utcOffset": 0,
-   "fetchedAt": "2026-12-22T01:48:03+00:00"
+   "fetchedAt": "2026-12-22T08:01:51+00:00"
   },
   "leavenworth": {
-   "t": -2.5,
+   "t": -5.1,
    "code": 0,
    "isDay": 0,
    "snowfall": 0,
@@ -1027,10 +1027,10 @@
    "precip": 0,
    "rain": 0,
    "utcOffset": -28800,
-   "fetchedAt": "2026-12-22T01:48:03+00:00"
+   "fetchedAt": "2026-12-22T08:01:51+00:00"
   },
   "leavenworth-kk": {
-   "t": -2.5,
+   "t": -5.1,
    "code": 0,
    "isDay": 0,
    "snowfall": 0,
@@ -1038,21 +1038,21 @@
    "precip": 0,
    "rain": 0,
    "utcOffset": -28800,
-   "fetchedAt": "2026-12-22T01:48:03+00:00"
+   "fetchedAt": "2026-12-22T08:01:51+00:00"
   },
   "jackson": {
-   "t": -6.6,
-   "code": 0,
+   "t": -9.7,
+   "code": 3,
    "isDay": 0,
    "snowfall": 0,
    "depth": 0.01,
    "precip": 0,
    "rain": 0,
    "utcOffset": -25200,
-   "fetchedAt": "2026-12-22T01:48:04+00:00"
+   "fetchedAt": "2026-12-22T08:01:52+00:00"
   },
   "newburyport": {
-   "t": 1.1,
+   "t": -0.2,
    "code": 0,
    "isDay": 0,
    "snowfall": 0,
@@ -1060,10 +1060,10 @@
    "precip": 0,
    "rain": 0,
    "utcOffset": -18000,
-   "fetchedAt": "2026-12-22T01:48:04+00:00"
+   "fetchedAt": "2026-12-22T08:01:52+00:00"
   },
   "whistler": {
-   "t": -5.6,
+   "t": -6.6,
    "code": 0,
    "isDay": 0,
    "snowfall": 0,
@@ -1071,10 +1071,10 @@
    "precip": 0,
    "rain": 0,
    "utcOffset": -25200,
-   "fetchedAt": "2026-12-22T01:48:04+00:00"
+   "fetchedAt": "2026-12-22T08:01:52+00:00"
   },
   "canmore": {
-   "t": -11.0,
+   "t": -11.4,
    "code": 3,
    "isDay": 0,
    "snowfall": 0,
@@ -1082,10 +1082,10 @@
    "precip": 0,
    "rain": 0,
    "utcOffset": -21600,
-   "fetchedAt": "2026-12-22T01:48:04+00:00"
+   "fetchedAt": "2026-12-22T08:01:52+00:00"
   },
   "collingwood": {
-   "t": 0.4,
+   "t": -0.6,
    "code": 3,
    "isDay": 0,
    "snowfall": 0,
@@ -1093,10 +1093,10 @@
    "precip": 0,
    "rain": 0,
    "utcOffset": -18000,
-   "fetchedAt": "2026-12-22T01:48:04+00:00"
+   "fetchedAt": "2026-12-22T08:01:52+00:00"
   },
   "nyc": {
-   "t": 4.5,
+   "t": 0.8,
    "code": 0,
    "isDay": 0,
    "snowfall": 0,
@@ -1104,10 +1104,10 @@
    "precip": 0,
    "rain": 0,
    "utcOffset": -18000,
-   "fetchedAt": "2026-12-22T01:48:04+00:00"
+   "fetchedAt": "2026-12-22T08:01:52+00:00"
   },
   "bryant-park": {
-   "t": 5.2,
+   "t": 1.5,
    "code": 0,
    "isDay": 0,
    "snowfall": 0,
@@ -1115,32 +1115,32 @@
    "precip": 0,
    "rain": 0,
    "utcOffset": -18000,
-   "fetchedAt": "2026-12-22T01:48:04+00:00"
+   "fetchedAt": "2026-12-22T08:01:52+00:00"
   },
   "rovaniemi-walk": {
-   "t": 0.1,
-   "code": 51,
+   "t": -1.7,
+   "code": 3,
    "isDay": 0,
    "snowfall": 0,
    "depth": 0.27,
-   "precip": 0.08,
-   "rain": 0.08,
+   "precip": 0,
+   "rain": 0,
    "utcOffset": 7200,
-   "fetchedAt": "2026-12-22T01:48:04+00:00"
+   "fetchedAt": "2026-12-22T08:01:52+00:00"
   },
   "trap-paris": {
-   "t": 7.6,
-   "code": 63,
-   "isDay": 0,
+   "t": 8.0,
+   "code": 3,
+   "isDay": 1,
    "snowfall": 0,
    "depth": 0,
-   "precip": 0.7,
-   "rain": 0.7,
+   "precip": 0,
+   "rain": 0,
    "utcOffset": 3600,
-   "fetchedAt": "2026-12-22T01:48:04+00:00"
+   "fetchedAt": "2026-12-22T08:01:52+00:00"
   },
   "boyne-city": {
-   "t": -1.2,
+   "t": -0.6,
    "code": 3,
    "isDay": 0,
    "snowfall": 0,
@@ -1148,10 +1148,10 @@
    "precip": 0,
    "rain": 0,
    "utcOffset": -18000,
-   "fetchedAt": "2026-12-22T01:48:02+00:00"
+   "fetchedAt": "2026-12-22T08:01:49+00:00"
   },
   "sturgis": {
-   "t": 5.9,
+   "t": -0.8,
    "code": 3,
    "isDay": 0,
    "snowfall": 0,
@@ -1159,40 +1159,40 @@
    "precip": 0,
    "rain": 0,
    "utcOffset": -25200,
-   "fetchedAt": "2026-12-22T01:48:02+00:00"
+   "fetchedAt": "2026-12-22T08:01:49+00:00"
   },
   "gramado": {
-   "t": 20.3,
-   "code": 1,
+   "t": 19.2,
+   "code": 3,
    "isDay": 0,
    "snowfall": 0,
    "depth": 0,
    "precip": 0,
    "rain": 0,
    "utcOffset": -10800,
-   "fetchedAt": "2026-12-22T01:48:03+00:00"
+   "fetchedAt": "2026-12-22T08:01:51+00:00"
   },
   "seoul-plaza": {
-   "t": 0.7,
-   "code": 1,
+   "t": 5.3,
+   "code": 0,
    "isDay": 1,
    "snowfall": 0,
    "depth": 0,
    "precip": 0,
    "rain": 0,
    "utcOffset": 32400,
-   "fetchedAt": "2026-12-22T01:48:02+00:00"
+   "fetchedAt": "2026-12-22T08:01:49+00:00"
   },
   "gwanghwamun": {
-   "t": 0.7,
-   "code": 1,
+   "t": 5.3,
+   "code": 0,
    "isDay": 1,
    "snowfall": 0,
    "depth": 0,
    "precip": 0,
    "rain": 0,
    "utcOffset": 32400,
-   "fetchedAt": "2026-12-22T01:48:02+00:00"
+   "fetchedAt": "2026-12-22T08:01:49+00:00"
   }
  },
  "obs": {
@@ -1200,445 +1200,445 @@
    "icao": "RKSS",
    "name": "Seoul/Gimpo Intl",
    "km": 17,
-   "time": "2026-12-22T01:00:00+00:00",
+   "time": "2026-12-22T07:00:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
-   "t": 5,
-   "raw": "METAR RKSS 220100Z 15004KT 120V180 9999 FEW045 BKN180 05/M01 Q1030 NOSIG"
+   "t": 8,
+   "raw": "METAR RKSS 220700Z 26004KT 9999 FEW045 BKN200 08/M03 Q1029 NOSIG"
   },
   "sapporo-odori": {
    "icao": "RJCC",
    "name": "Sapporo/Chitose Arpt",
    "km": 42,
-   "time": "2026-12-22T01:30:00+00:00",
+   "time": "2026-12-22T07:30:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
-   "t": 2,
-   "raw": "METAR RJCC 220130Z 34004KT 310V010 9999 FEW020 SCT045 02/M05 Q1025"
+   "t": 0,
+   "raw": "METAR RJCC 220730Z 03003KT 9999 FEW020 00/M07 Q1027"
   },
   "kusatsu": {
    "icao": "RJTY",
    "name": "Yokota",
    "km": 118,
-   "time": "2026-12-22T00:55:00+00:00",
+   "time": "2026-12-22T06:55:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
-   "t": 5.8,
-   "raw": "METAR RJTY 220055Z AUTO 33003KT 10SM CLR 06/02 A3045 RMK AO2 SLP319 T00580019 $"
+   "t": 9.7,
+   "raw": "METAR RJTY 220655Z AUTO 06005KT 10SM CLR 10/01 A3040 RMK AO2 SLP302 T00970008 $"
   },
   "rovaniemi": {
    "icao": "EFRO",
    "name": "Rovaniemi Arpt",
    "km": 2,
-   "time": "2026-12-22T01:20:00+00:00",
-   "wx": "-SN",
-   "label": "약한 눈",
-   "snow": true,
+   "time": "2026-12-22T07:50:00+00:00",
+   "wx": "BCFG",
+   "label": "안개",
+   "snow": false,
    "rain": false,
-   "t": 0,
-   "raw": "METAR EFRO 220120Z AUTO 35005KT 3600 -SN FEW002 OVC020 M00/M00 Q0997"
+   "t": -4,
+   "raw": "METAR EFRO 220750Z AUTO 31006KT 1200 R21/1600D BCFG OVC001 M04/M04 Q1003"
   },
   "levi": {
    "icao": "EFKT",
    "name": "Kittilä Arpt",
    "km": 12,
-   "time": "2026-12-22T01:20:00+00:00",
-   "wx": "BCFG",
-   "label": "안개",
+   "time": "2026-12-22T07:50:00+00:00",
+   "wx": "",
+   "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
-   "t": -2,
-   "raw": "METAR EFKT 220120Z AUTO 30005KT 260V320 1100 R16/1300D BCFG VV002 M02/M02 Q0997"
+   "t": -7,
+   "raw": "METAR EFKT 220750Z AUTO VRB01KT CAVOK M07/M07 Q1002"
   },
   "turku": {
    "icao": "EFTU",
    "name": "Turku Arpt",
    "km": 7,
-   "time": "2026-12-22T01:20:00+00:00",
-   "wx": "-SHRA",
-   "label": "약한 소나기",
+   "time": "2026-12-22T07:50:00+00:00",
+   "wx": "",
+   "label": "특이 현상 없음",
    "snow": false,
-   "rain": true,
-   "t": 3,
-   "raw": "METAR EFTU 220120Z AUTO 28009KT 9999 -SHRA OVC002 03/03 Q1004"
+   "rain": false,
+   "t": 1,
+   "raw": "METAR EFTU 220750Z AUTO 22003KT 9999 FEW009 OVC023 01/01 Q1010"
   },
   "joensuu": {
    "icao": "EFJO",
    "name": "Joensuu Arpt",
    "km": 10,
-   "time": "2026-12-22T01:20:00+00:00",
-   "wx": "BCFG",
-   "label": "안개",
+   "time": "2026-12-22T07:50:00+00:00",
+   "wx": "-SHRA",
+   "label": "약한 소나기",
    "snow": false,
-   "rain": false,
-   "t": 2,
-   "raw": "METAR EFJO 220120Z AUTO 17009KT 1100 R28/1400D BCFG VV002 02/02 Q1001"
+   "rain": true,
+   "t": 3,
+   "raw": "METAR EFJO 220750Z AUTO 24007KT 9999 -SHRA OVC003 03/03 Q1005"
   },
   "munich": {
    "icao": "EDMO",
    "name": "Oberpfaffenhofe Arpt",
    "km": 23,
-   "time": "2026-12-22T01:20:00+00:00",
-   "wx": "",
-   "label": "특이 현상 없음",
+   "time": "2026-12-22T07:50:00+00:00",
+   "wx": "BR",
+   "label": "박무",
    "snow": false,
    "rain": false,
-   "t": 1,
-   "raw": "METAR EDMO 220120Z AUTO 16004KT CAVOK 01/01 Q1005"
+   "t": -2,
+   "raw": "METAR EDMO 220750Z AUTO 01003KT 9999 BR NCD M02/M02 Q1004"
   },
   "vienna-rathaus": {
    "icao": "LOWW",
    "name": "Vienna Intl",
    "km": 20,
-   "time": "2026-12-22T01:20:00+00:00",
+   "time": "2026-12-22T07:50:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
-   "t": 4,
-   "raw": "METAR LOWW 220120Z 35005KT CAVOK 04/03 Q1007 NOSIG"
+   "t": 5,
+   "raw": "METAR LOWW 220750Z 33003KT 290V350 9999 FEW009 OVC015 05/04 Q1007 TEMPO BKN010"
   },
   "nuremberg": {
    "icao": "EDDN",
    "name": "Nurnberg Arpt",
    "km": 6,
-   "time": "2026-12-22T01:20:00+00:00",
+   "time": "2026-12-22T07:50:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
-   "t": 4,
-   "raw": "METAR EDDN 220120Z AUTO 11006KT 9999 FEW018 BKN036 BKN045 04/04 Q1005"
+   "t": 1,
+   "raw": "METAR EDDN 220750Z AUTO 15005KT 7000 OVC005 01/01 Q1006 TEMPO OVC004"
   },
   "dresden": {
    "icao": "EDDC",
    "name": "Dresden Arpt",
    "km": 9,
-   "time": "2026-12-22T01:20:00+00:00",
-   "wx": "",
-   "label": "특이 현상 없음",
-   "snow": false,
-   "rain": false,
-   "t": 1,
-   "raw": "METAR EDDC 220120Z AUTO 15003KT 090V190 9000 NCD 01/M00 Q1007"
-  },
-  "cologne": {
-   "icao": "EDDK",
-   "name": "Koln-Bonn Arpt",
-   "km": 16,
-   "time": "2026-12-22T01:20:00+00:00",
-   "wx": "",
-   "label": "특이 현상 없음",
-   "snow": false,
-   "rain": false,
-   "t": 5,
-   "raw": "METAR EDDK 220120Z AUTO 12007KT CAVOK 05/03 Q1002 NOSIG"
-  },
-  "bremen": {
-   "icao": "EDDW",
-   "name": "Bremen Arpt",
-   "km": 3,
-   "time": "2026-12-22T01:20:00+00:00",
-   "wx": "",
-   "label": "특이 현상 없음",
-   "snow": false,
-   "rain": false,
-   "t": 6,
-   "raw": "METAR EDDW 220120Z AUTO 13005KT 6000 FEW020 06/05 Q1003"
-  },
-  "hildesheim": {
-   "icao": "EDDV",
-   "name": "Hannover Arpt",
-   "km": 40,
-   "time": "2026-12-22T01:20:00+00:00",
-   "wx": "",
-   "label": "특이 현상 없음",
-   "snow": false,
-   "rain": false,
-   "t": 5,
-   "raw": "METAR EDDV 220120Z AUTO 16004KT 130V200 CAVOK 05/03 Q1004"
-  },
-  "sint-niklaas": {
-   "icao": "EBAW",
-   "name": "Antwerp Intl",
-   "km": 22,
-   "time": "2026-12-22T01:20:00+00:00",
-   "wx": "DZ RA",
-   "label": "이슬비, 비",
-   "snow": false,
-   "rain": true,
-   "t": 7,
-   "raw": "METAR EBAW 220120Z AUTO 15008KT 9999 DZRA FEW009/// SCT012/// BKN014/// 07/05 Q0999"
-  },
-  "sittard": {
-   "icao": "ETNG",
-   "name": "Geilenkirchen",
-   "km": 12,
-   "time": "2026-12-22T00:50:00+00:00",
-   "wx": "",
-   "label": "특이 현상 없음",
-   "snow": false,
-   "rain": false,
-   "t": 6,
-   "raw": "METAR ETNG 220050Z 13005KT 090V160 9999 BKN034 06/03 Q1001"
-  },
-  "brussels": {
-   "icao": "EBBR",
-   "name": "Brussels Intl",
-   "km": 13,
-   "time": "2026-12-22T01:20:00+00:00",
-   "wx": "-RA",
-   "label": "약한 비",
-   "snow": false,
-   "rain": true,
-   "t": 7,
-   "raw": "METAR EBBR 220120Z 15010KT 9999 -RA SCT018 BKN022 07/04 Q0999 NOSIG"
-  },
-  "prague-ots": {
-   "icao": "LKKB",
-   "name": "Prague/Kbely Arpt",
-   "km": 9,
-   "time": "2026-12-22T01:00:00+00:00",
-   "wx": "FG",
-   "label": "안개",
-   "snow": false,
-   "rain": false,
-   "t": 3,
-   "raw": "METAR LKKB 220100Z 07004KT 0500 R24/0750N FG VV002 03/02 Q1008"
-  },
-  "zurich": {
-   "icao": "LSMD",
-   "name": "Dübendorf Arpt",
-   "km": 9,
-   "time": "2026-12-22T01:20:00+00:00",
-   "wx": "",
-   "label": "특이 현상 없음",
-   "snow": false,
-   "rain": false,
-   "t": 1,
-   "raw": "METAR LSMD 220120Z AUTO 12003KT 9999NDV NCD 01/01 Q1005 RMK"
-  },
-  "jena": {
-   "icao": "EDDE",
-   "name": "Erfurt Arpt",
-   "km": 44,
-   "time": "2026-12-22T01:20:00+00:00",
-   "wx": "",
-   "label": "특이 현상 없음",
-   "snow": false,
-   "rain": false,
-   "t": 3,
-   "raw": "METAR EDDE 220120Z AUTO 24006KT CAVOK 03/02 Q1005"
-  },
-  "badenbaden": {
-   "icao": "EDSB",
-   "name": "Baden Arpt",
-   "km": 12,
-   "time": "2026-12-22T01:20:00+00:00",
-   "wx": "",
-   "label": "특이 현상 없음",
-   "snow": false,
-   "rain": false,
-   "t": 4,
-   "raw": "METAR EDSB 220120Z AUTO 03002KT CAVOK 04/03 Q1004"
-  },
-  "munster-fr": {
-   "icao": "LFGA",
-   "name": "Colmar/Houssen Arpt",
-   "km": 18,
-   "time": "2026-12-21T23:00:00+00:00",
-   "wx": "",
-   "label": "특이 현상 없음",
-   "snow": false,
-   "rain": false,
-   "t": 5,
-   "raw": "METAR LFGA 212300Z AUTO VRB03KT 9999 SCT012 BKN082 05/04 Q1005"
-  },
-  "basel": {
-   "icao": "LFSB",
-   "name": "Basel/Euro Arpt",
-   "km": 8,
-   "time": "2026-12-22T01:30:00+00:00",
+   "time": "2026-12-22T07:50:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
    "t": 2,
-   "raw": "METAR LFSB 220130Z AUTO 18003KT 8000 NSC 02/02 Q1004"
+   "raw": "METAR EDDC 220750Z AUTO 14004KT CAVOK 02/00 Q1007 NOSIG"
   },
-  "luzern": {
-   "icao": "LSME",
-   "name": "Emmen Arpt",
-   "km": 5,
-   "time": "2026-12-22T01:20:00+00:00",
+  "cologne": {
+   "icao": "EDDK",
+   "name": "Koln-Bonn Arpt",
+   "km": 16,
+   "time": "2026-12-22T07:50:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
-   "t": -1,
-   "raw": "METAR LSME 220120Z AUTO 25002KT 6000NDV FEW001 M01/M02 Q1005 RMK"
-  },
-  "stmoritz": {
-   "icao": "LSZS",
-   "name": "Samedan Arpt",
-   "km": 4,
-   "time": "2026-12-22T01:20:00+00:00",
-   "wx": "FZFG",
-   "label": "안개",
-   "snow": false,
-   "rain": false,
-   "t": -8,
-   "raw": "METAR LSZS 220120Z AUTO 22001KT 0750 FZFG VV003 M08/M09 Q1004 RESN"
-  },
-  "prague": {
-   "icao": "LKKB",
-   "name": "Prague/Kbely Arpt",
-   "km": 10,
-   "time": "2026-12-22T01:00:00+00:00",
-   "wx": "FG",
-   "label": "안개",
-   "snow": false,
-   "rain": false,
-   "t": 3,
-   "raw": "METAR LKKB 220100Z 07004KT 0500 R24/0750N FG VV002 03/02 Q1008"
-  },
-  "eger": {
-   "icao": "LHSN",
-   "name": "Szolnok",
-   "km": 87,
-   "time": "2026-12-22T01:15:00+00:00",
-   "wx": "-RA FG",
-   "label": "약한 비, 안개",
-   "snow": false,
-   "rain": true,
    "t": 7,
-   "raw": "METAR LHSN 220115Z 03003KT 0800 R20/P2000 -RA FG BKN002 OVC020 07/07 Q1006 RERADZ NOSIG RMK AMB"
+   "raw": "METAR EDDK 220750Z AUTO 13006KT 100V160 9999 FEW042 SCT049 07/03 Q1004 NOSIG"
   },
-  "kranjska": {
-   "icao": "LOWK",
-   "name": "Klagenfurt Arpt",
-   "km": 45,
-   "time": "2026-12-22T01:20:00+00:00",
-   "wx": "",
-   "label": "특이 현상 없음",
-   "snow": false,
-   "rain": false,
-   "t": 4,
-   "raw": "METAR LOWK 220120Z AUTO 25002KT 9999 FEW007 BKN019 04/03 Q1006"
-  },
-  "oudenaarde": {
-   "icao": "LFQQ",
-   "name": "Lille/Lesquin Arpt",
-   "km": 48,
-   "time": "2026-12-22T01:30:00+00:00",
-   "wx": "-DZ BR",
-   "label": "약한 이슬비, 박무",
-   "snow": false,
-   "rain": true,
-   "t": 7,
-   "raw": "METAR LFQQ 220130Z AUTO 16010KT 5000 -DZ BR OVC004/// ///CB 07/07 Q0998 REDZ"
-  },
-  "amsterdam": {
-   "icao": "EHAM",
-   "name": "Amsterdam/Schiphol Arpt",
-   "km": 10,
-   "time": "2026-12-22T01:25:00+00:00",
-   "wx": "-RA -DZ",
-   "label": "약한 비, 약한 이슬비",
-   "snow": false,
-   "rain": true,
-   "t": 7,
-   "raw": "METAR EHAM 220125Z 15010KT 9999 -RADZ FEW009 SCT034 BKN042 07/05 Q0999 NOSIG"
-  },
-  "groningen": {
-   "icao": "EHGG",
-   "name": "Groningen Arpt",
-   "km": 11,
-   "time": "2026-12-22T01:25:00+00:00",
-   "wx": "",
-   "label": "특이 현상 없음",
-   "snow": false,
-   "rain": false,
-   "t": 6,
-   "raw": "METAR EHGG 220125Z AUTO 14006KT 100V170 6000 OVC041 06/06 Q1001"
-  },
-  "tallinn": {
-   "icao": "EETN",
-   "name": "Tallin Arpt",
-   "km": 4,
-   "time": "2026-12-22T01:20:00+00:00",
+  "bremen": {
+   "icao": "EDDW",
+   "name": "Bremen Arpt",
+   "km": 3,
+   "time": "2026-12-22T07:50:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
    "t": 5,
-   "raw": "METAR EETN 220120Z 24009KT 9999 BKN007 OVC015 05/05 Q1005"
+   "raw": "METAR EDDW 220750Z AUTO 13004KT 090V160 8000 FEW025 BKN034 05/04 Q1005 NOSIG"
   },
-  "dublin": {
-   "icao": "EIDW",
-   "name": "Dublin Arpt",
+  "hildesheim": {
+   "icao": "EDDV",
+   "name": "Hannover Arpt",
+   "km": 40,
+   "time": "2026-12-22T07:50:00+00:00",
+   "wx": "",
+   "label": "특이 현상 없음",
+   "snow": false,
+   "rain": false,
+   "t": 5,
+   "raw": "METAR EDDV 220750Z AUTO 11005KT 080V140 CAVOK 05/04 Q1006 NOSIG"
+  },
+  "sint-niklaas": {
+   "icao": "EBAW",
+   "name": "Antwerp Intl",
+   "km": 22,
+   "time": "2026-12-22T07:50:00+00:00",
+   "wx": "-DZ",
+   "label": "약한 이슬비",
+   "snow": false,
+   "rain": true,
+   "t": 7,
+   "raw": "METAR EBAW 220750Z 16006KT 4000 -DZ FEW003 BKN005 07/06 Q1002 TEMPO 2500 RADZ"
+  },
+  "sittard": {
+   "icao": "ETNG",
+   "name": "Geilenkirchen",
+   "km": 12,
+   "time": "2026-12-22T07:50:00+00:00",
+   "wx": "-RA",
+   "label": "약한 비",
+   "snow": false,
+   "rain": true,
+   "t": 6,
+   "raw": "METAR ETNG 220750Z 13003KT 090V150 9999 -RA BKN028 BKN036 06/04 Q1003"
+  },
+  "brussels": {
+   "icao": "EBBR",
+   "name": "Brussels Intl",
+   "km": 13,
+   "time": "2026-12-22T07:50:00+00:00",
+   "wx": "",
+   "label": "특이 현상 없음",
+   "snow": false,
+   "rain": false,
+   "t": 6,
+   "raw": "METAR EBBR 220750Z 16007KT 9999 SCT013 BKN016 06/05 Q1002 TEMPO 4500 -DZ BKN009"
+  },
+  "prague-ots": {
+   "icao": "LKKB",
+   "name": "Prague/Kbely Arpt",
    "km": 9,
-   "time": "2026-12-22T01:30:00+00:00",
+   "time": "2026-12-22T07:00:00+00:00",
+   "wx": "FG",
+   "label": "안개",
+   "snow": false,
+   "rain": false,
+   "t": 2,
+   "raw": "METAR LKKB 220700Z 04003KT 010V080 0100 R24/0600N FG VV002 02/01 Q1007 NOSIG"
+  },
+  "zurich": {
+   "icao": "LSMD",
+   "name": "Dübendorf Arpt",
+   "km": 9,
+   "time": "2026-12-22T07:50:00+00:00",
+   "wx": "FG",
+   "label": "안개",
+   "snow": false,
+   "rain": false,
+   "t": -2,
+   "raw": "METAR LSMD 220750Z AUTO 00000KT 0200NDV R11/0225N R29/0250N FG SCT001 SCT200 M02/M02 Q1004 RMK"
+  },
+  "jena": {
+   "icao": "EDDE",
+   "name": "Erfurt Arpt",
+   "km": 44,
+   "time": "2026-12-22T07:50:00+00:00",
+   "wx": "",
+   "label": "특이 현상 없음",
+   "snow": false,
+   "rain": false,
+   "t": 3,
+   "raw": "METAR EDDE 220750Z AUTO 19002KT 9999 BKN044 03/01 Q1006 NOSIG"
+  },
+  "badenbaden": {
+   "icao": "EDSB",
+   "name": "Baden Arpt",
+   "km": 12,
+   "time": "2026-12-22T07:50:00+00:00",
+   "wx": "FZFG",
+   "label": "안개",
+   "snow": false,
+   "rain": false,
+   "t": -1,
+   "raw": "METAR EDSB 220750Z AUTO 20002KT 0750 0150 R21/0225N FZFG BKN002 M01/M01 Q1004"
+  },
+  "munster-fr": {
+   "icao": "LFGA",
+   "name": "Colmar/Houssen Arpt",
+   "km": 18,
+   "time": "2026-12-22T07:30:00+00:00",
+   "wx": "",
+   "label": "특이 현상 없음",
+   "snow": false,
+   "rain": false,
+   "t": 0,
+   "raw": "METAR LFGA 220730Z AUTO 00000KT CAVOK 00/00 Q1004"
+  },
+  "basel": {
+   "icao": "LFSB",
+   "name": "Basel/Euro Arpt",
+   "km": 8,
+   "time": "2026-12-22T07:30:00+00:00",
+   "wx": "",
+   "label": "특이 현상 없음",
+   "snow": false,
+   "rain": false,
+   "t": 2,
+   "raw": "METAR LFSB 220730Z AUTO 18004KT 9999 FEW051 BKN088 OVC180 02/01 Q1003"
+  },
+  "luzern": {
+   "icao": "LSME",
+   "name": "Emmen Arpt",
+   "km": 5,
+   "time": "2026-12-22T07:50:00+00:00",
+   "wx": "FG",
+   "label": "안개",
+   "snow": false,
+   "rain": false,
+   "t": 0,
+   "raw": "METAR LSME 220750Z AUTO 00000KT 0200NDV R04/0650N R22/0250N FG FEW001 BKN003 OVC091 M00/M01 Q1004 RMK"
+  },
+  "stmoritz": {
+   "icao": "LSZS",
+   "name": "Samedan Arpt",
+   "km": 4,
+   "time": "2026-12-22T07:50:00+00:00",
+   "wx": "BCFG",
+   "label": "안개",
+   "snow": false,
+   "rain": false,
+   "t": -15,
+   "raw": "METAR LSZS 220750Z 23001KT 9999 BCFG NSC M15/M16 Q1004 RMK C TRL180"
+  },
+  "prague": {
+   "icao": "LKKB",
+   "name": "Prague/Kbely Arpt",
+   "km": 10,
+   "time": "2026-12-22T07:00:00+00:00",
+   "wx": "FG",
+   "label": "안개",
+   "snow": false,
+   "rain": false,
+   "t": 2,
+   "raw": "METAR LKKB 220700Z 04003KT 010V080 0100 R24/0600N FG VV002 02/01 Q1007 NOSIG"
+  },
+  "eger": {
+   "icao": "LHSN",
+   "name": "Szolnok",
+   "km": 87,
+   "time": "2026-12-22T07:15:00+00:00",
+   "wx": "",
+   "label": "특이 현상 없음",
+   "snow": false,
+   "rain": false,
+   "t": 9,
+   "raw": "METAR LHSN 220715Z 13005KT CAVOK 09/08 Q1004 NOSIG RMK BLU"
+  },
+  "kranjska": {
+   "icao": "LOWK",
+   "name": "Klagenfurt Arpt",
+   "km": 45,
+   "time": "2026-12-22T07:50:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
    "t": 4,
-   "raw": "METAR EIDW 220130Z 27014KT 9999 FEW012 04/02 Q1003 NOSIG"
+   "raw": "METAR LOWK 220750Z AUTO 00000KT 8000 FEW009 BKN019 04/03 Q1007 NOSIG"
+  },
+  "oudenaarde": {
+   "icao": "LFQQ",
+   "name": "Lille/Lesquin Arpt",
+   "km": 48,
+   "time": "2026-12-22T07:30:00+00:00",
+   "wx": "-DZ",
+   "label": "약한 이슬비",
+   "snow": false,
+   "rain": true,
+   "t": 7,
+   "raw": "METAR LFQQ 220730Z AUTO 29008KT 9999 -DZ OVC009 07/07 Q1002"
+  },
+  "amsterdam": {
+   "icao": "EHAM",
+   "name": "Amsterdam/Schiphol Arpt",
+   "km": 10,
+   "time": "2026-12-22T07:55:00+00:00",
+   "wx": "-DZ",
+   "label": "약한 이슬비",
+   "snow": false,
+   "rain": true,
+   "t": 6,
+   "raw": "METAR EHAM 220755Z 14008KT 4500 -DZ FEW003 BKN004 06/06 Q1002 NOSIG"
+  },
+  "groningen": {
+   "icao": "EHGG",
+   "name": "Groningen Arpt",
+   "km": 11,
+   "time": "2026-12-22T07:55:00+00:00",
+   "wx": "",
+   "label": "특이 현상 없음",
+   "snow": false,
+   "rain": false,
+   "t": 6,
+   "raw": "METAR EHGG 220755Z AUTO 12004KT 100V160 9999 OVC040 06/05 Q1003 NOSIG"
+  },
+  "tallinn": {
+   "icao": "EETN",
+   "name": "Tallin Arpt",
+   "km": 4,
+   "time": "2026-12-22T07:50:00+00:00",
+   "wx": "",
+   "label": "특이 현상 없음",
+   "snow": false,
+   "rain": false,
+   "t": 5,
+   "raw": "METAR EETN 220750Z 21003KT 9999 FEW007 OVC026 05/04 Q1011 TEMPO BKN004"
+  },
+  "dublin": {
+   "icao": "EIDW",
+   "name": "Dublin Arpt",
+   "km": 9,
+   "time": "2026-12-22T07:30:00+00:00",
+   "wx": "",
+   "label": "특이 현상 없음",
+   "snow": false,
+   "rain": false,
+   "t": 3,
+   "raw": "METAR EIDW 220730Z 27011KT 9999 FEW011 03/01 Q1008 NOSIG"
   },
   "leavenworth": {
    "icao": "KEAT",
    "name": "Wenatchee/Pangborn Mem",
    "km": 41,
-   "time": "2026-12-22T00:55:00+00:00",
+   "time": "2026-12-22T07:55:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
-   "t": -3.3,
-   "raw": "METAR KEAT 220055Z AUTO 00000KT 10SM CLR M03/M04 A2970 RMK AO2 SNB18E26 SLP071 P0000 T10331044"
+   "t": -6.1,
+   "raw": "METAR KEAT 220755Z AUTO 05003KT 9SM CLR M06/M08 A2989 RMK AO2 SNB21E50 SLP138 P0000 T10611083 400061072"
   },
   "leavenworth-kk": {
    "icao": "KEAT",
    "name": "Wenatchee/Pangborn Mem",
    "km": 41,
-   "time": "2026-12-22T00:55:00+00:00",
+   "time": "2026-12-22T07:55:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
-   "t": -3.3,
-   "raw": "METAR KEAT 220055Z AUTO 00000KT 10SM CLR M03/M04 A2970 RMK AO2 SNB18E26 SLP071 P0000 T10331044"
+   "t": -6.1,
+   "raw": "METAR KEAT 220755Z AUTO 05003KT 9SM CLR M06/M08 A2989 RMK AO2 SNB21E50 SLP138 P0000 T10611083 400061072"
   },
   "jackson": {
    "icao": "KJAC",
    "name": "Jackson Hole Arpt",
    "km": 15,
-   "time": "2026-12-22T00:56:00+00:00",
+   "time": "2026-12-22T03:56:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
-   "t": -6,
-   "raw": "METAR KJAC 220056Z 21009G19KT 10SM SCT033 OVC044 M06/M13 A2962"
+   "t": -8,
+   "raw": "METAR KJAC 220356Z 20009KT 10SM SCT035 BKN045 BKN050 M08/M14 A2966"
   },
   "newburyport": {
    "icao": "KLWM",
    "name": "Lawrence Muni",
    "km": 23,
-   "time": "2026-12-22T00:54:00+00:00",
+   "time": "2026-12-22T07:54:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
-   "t": 3.3,
-   "raw": "METAR KLWM 220054Z 25009KT 10SM CLR 03/M02 A2986 RMK AO2 SLP114 T00331022"
+   "t": -0.6,
+   "raw": "METAR KLWM 220754Z AUTO 00000KT 10SM FEW040 M01/M03 A3007 RMK AO2 SLP183 T10061033"
   },
   "whistler": {
    "icao": "CWAE",
@@ -1656,97 +1656,97 @@
    "icao": "CWZG",
    "name": "Banff ",
    "km": 18,
-   "time": "2026-12-22T01:00:00+00:00",
+   "time": "2026-12-22T07:00:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
-   "t": -9.4,
-   "raw": "METAR CWZG 220100Z AUTO 02004KT M09/M12 RMK AO1 1PAST HR SOG 17 1029 SLP079 P0000 T10941115 50001"
+   "t": -12.3,
+   "raw": "METAR CWZG 220700Z AUTO 00000KT M12/M14 RMK AO1 SOG 17 1018 SLP127 T11231138"
   },
   "collingwood": {
    "icao": "CXET",
    "name": "Egbert CS",
    "km": 46,
-   "time": "2026-12-22T01:00:00+00:00",
+   "time": "2026-12-22T07:00:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
-   "t": -0.4,
-   "raw": "METAR CXET 220100Z AUTO 29005KT M00/M01 RMK AO1 SLP167 T10041011 53023"
+   "t": -0.5,
+   "raw": "METAR CXET 220700Z AUTO 09004KT M01/M03 RMK AO1 SLP198 T10051027 51014"
   },
   "nyc": {
    "icao": "KNYC",
    "name": "New York/Central Park",
    "km": 3,
-   "time": "2026-12-22T00:51:00+00:00",
+   "time": "2026-12-22T07:51:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
-   "t": 8.3,
-   "raw": "METAR KNYC 220051Z AUTO VRB06KT 10SM CLR 08/M12 A2998 RMK AO2 SLP144 T00831117"
+   "t": 3.9,
+   "raw": "METAR KNYC 220751Z AUTO 28006KT 10SM CLR 04/M08 A3017 RMK AO2 SLP208 T00391078"
   },
   "bryant-park": {
    "icao": "KNYC",
    "name": "New York/Central Park",
    "km": 3,
-   "time": "2026-12-22T00:51:00+00:00",
+   "time": "2026-12-22T07:51:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
-   "t": 8.3,
-   "raw": "METAR KNYC 220051Z AUTO VRB06KT 10SM CLR 08/M12 A2998 RMK AO2 SLP144 T00831117"
+   "t": 3.9,
+   "raw": "METAR KNYC 220751Z AUTO 28006KT 10SM CLR 04/M08 A3017 RMK AO2 SLP208 T00391078"
   },
   "rovaniemi-walk": {
    "icao": "EFRO",
    "name": "Rovaniemi Arpt",
    "km": 2,
-   "time": "2026-12-22T01:20:00+00:00",
-   "wx": "-SN",
-   "label": "약한 눈",
-   "snow": true,
+   "time": "2026-12-22T07:50:00+00:00",
+   "wx": "BCFG",
+   "label": "안개",
+   "snow": false,
    "rain": false,
-   "t": 0,
-   "raw": "METAR EFRO 220120Z AUTO 35005KT 3600 -SN FEW002 OVC020 M00/M00 Q0997"
+   "t": -4,
+   "raw": "METAR EFRO 220750Z AUTO 31006KT 1200 R21/1600D BCFG OVC001 M04/M04 Q1003"
   },
   "trap-paris": {
    "icao": "LFPB",
    "name": "Paris/Le Bourge Arpt",
    "km": 13,
-   "time": "2026-12-22T01:30:00+00:00",
-   "wx": "RA",
-   "label": "비",
+   "time": "2026-12-22T07:30:00+00:00",
+   "wx": "",
+   "label": "특이 현상 없음",
    "snow": false,
-   "rain": true,
-   "t": 7,
-   "raw": "METAR LFPB 220130Z AUTO VRB01KT 6000 RA OVC007/// ///TCU 07/07 Q0998"
+   "rain": false,
+   "t": 8,
+   "raw": "METAR LFPB 220730Z AUTO 30006KT 9999 FEW015 OVC031 OVC036 08/06 Q1003"
   },
   "boyne-city": {
    "icao": "KBFA",
    "name": "Boyne Falls Arpt",
    "km": 9,
-   "time": "2026-12-22T01:35:00+00:00",
+   "time": "2026-12-22T07:55:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
-   "t": -1,
-   "raw": "METAR KBFA 220135Z AUTO 18004KT 10SM OVC090 M01/M03 A3001 RMK AO2"
+   "t": 0,
+   "raw": "METAR KBFA 220755Z AUTO VRB05KT 10SM CLR 00/M04 A2996 RMK AO2"
   },
   "sturgis": {
    "icao": "K49B",
    "name": "Sturgis Muni",
    "km": 10,
-   "time": "2026-12-22T01:35:00+00:00",
+   "time": "2026-12-22T07:55:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
-   "t": 5,
-   "raw": "METAR K49B 220135Z AUTO 30013KT 10SM OVC060 05/M01 A2942 RMK AO2"
+   "t": 1,
+   "raw": "METAR K49B 220755Z AUTO 30012G18KT 10SM OVC085 01/M05 A2958 RMK AO2"
   },
   "gramado": {
    "icao": "SBCX",
@@ -1764,118 +1764,118 @@
    "icao": "RKSS",
    "name": "Seoul/Gimpo Intl",
    "km": 17,
-   "time": "2026-12-22T01:00:00+00:00",
+   "time": "2026-12-22T07:00:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
-   "t": 5,
-   "raw": "METAR RKSS 220100Z 15004KT 120V180 9999 FEW045 BKN180 05/M01 Q1030 NOSIG"
+   "t": 8,
+   "raw": "METAR RKSS 220700Z 26004KT 9999 FEW045 BKN200 08/M03 Q1029 NOSIG"
   },
   "gwanghwamun": {
    "icao": "RKSS",
    "name": "Seoul/Gimpo Intl",
    "km": 16,
-   "time": "2026-12-22T01:00:00+00:00",
+   "time": "2026-12-22T07:00:00+00:00",
    "wx": "",
    "label": "특이 현상 없음",
    "snow": false,
    "rain": false,
-   "t": 5,
-   "raw": "METAR RKSS 220100Z 15004KT 120V180 9999 FEW045 BKN180 05/M01 Q1030 NOSIG"
+   "t": 8,
+   "raw": "METAR RKSS 220700Z 26004KT 9999 FEW045 BKN200 08/M03 Q1029 NOSIG"
   }
  },
  "thumbs": {
   "vienna-rathaus": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
-   "changes": 93,
-   "hash": "6e5e7a3c2944",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
+   "changes": 94,
+   "hash": "42fc977a7a2c",
    "url": "https://cams.tourispo.com/images/ecu/content/c_webcam/wien-rathausplatz_n181769-70248-0_l.jpg",
-   "changedAt": "2026-12-22T01:48:06+00:00",
+   "changedAt": "2026-12-22T08:01:56+00:00",
    "same": 0,
-   "etag": "\"6b29d55e-165af\"",
+   "etag": "\"6b2a29cb-17954\"",
    "wide": true,
-   "takenAt": "2026-12-22T01:41:50+00:00"
+   "takenAt": "2026-12-22T07:42:03+00:00"
   },
   "dresden": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
-   "changes": 92,
-   "hash": "510fc21fda51",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
+   "changes": 93,
+   "hash": "7673abacc82c",
    "url": "https://cams.tourispo.com/images/ecu/content/c_webcam/dresden-frauenkirche-und-neumarkt_n4797716-76756-0_l.jpg",
-   "changedAt": "2026-12-22T01:48:06+00:00",
+   "changedAt": "2026-12-22T08:01:56+00:00",
    "same": 0,
-   "etag": "\"6b29d5aa-15026\"",
+   "etag": "\"6b2a2a16-21d13\"",
    "wide": true,
-   "takenAt": "2026-12-22T01:43:06+00:00"
+   "takenAt": "2026-12-22T07:43:18+00:00"
   },
   "jena": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
    "changes": 0,
    "hash": "26853482ea7e",
    "url": "https://i.ytimg.com/vi/0UbGQoCOlsY/maxresdefault_live.jpg",
    "changedAt": "2026-11-18T06:18:22+00:00",
-   "same": 99,
+   "same": 100,
    "etag": "\"1785749003\"",
    "wide": true,
    "static": true
   },
   "eger": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
-   "changes": 96,
-   "hash": "0946fd0befb0",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
+   "changes": 97,
+   "hash": "1018b230afba",
    "url": "https://i.ytimg.com/vi/HKVZx5EdnIs/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:06+00:00",
+   "changedAt": "2026-12-22T08:01:56+00:00",
    "same": 0,
-   "etag": "\"74000\"",
+   "etag": "\"74075\"",
    "wide": true,
    "static": false
   },
   "leavenworth": {
-   "fetchedAt": "2026-12-22T01:48:07+00:00",
-   "changes": 94,
-   "hash": "fec6b5ad9467",
+   "fetchedAt": "2026-12-22T08:01:57+00:00",
+   "changes": 95,
+   "hash": "bb33b13a08c0",
    "url": "https://i.ytimg.com/vi/XjhxRZEm638/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:07+00:00",
+   "changedAt": "2026-12-22T08:01:57+00:00",
    "same": 0,
-   "etag": "\"244844\"",
+   "etag": "\"244919\"",
    "wide": true,
    "static": false
   },
   "leavenworth-kk": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
-   "changes": 94,
-   "hash": "def0917372ae",
+   "fetchedAt": "2026-12-22T08:01:57+00:00",
+   "changes": 95,
+   "hash": "a7981fb00236",
    "url": "https://i.ytimg.com/vi/TmtVbezZaqg/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:06+00:00",
+   "changedAt": "2026-12-22T08:01:57+00:00",
    "same": 0,
-   "etag": "\"246281\"",
+   "etag": "\"246356\"",
    "wide": true,
    "static": false
   },
   "rovaniemi-walk": {
-   "fetchedAt": "2026-12-22T01:48:07+00:00",
+   "fetchedAt": "2026-12-22T08:01:57+00:00",
    "changes": 0,
    "hash": "a43a510d4fdd",
    "url": "https://i.ytimg.com/vi/quAzBLGq43M/maxresdefault_live.jpg",
    "changedAt": "2026-11-18T06:18:23+00:00",
-   "same": 99,
+   "same": 100,
    "etag": "\"1089\"",
    "wide": true,
    "static": true
   },
   "seoul-gyeongbok": {
-   "fetchedAt": "2026-12-22T01:48:05+00:00",
+   "fetchedAt": "2026-12-22T08:01:55+00:00",
    "changes": 0,
    "hash": "a374d4341fd2",
    "url": "https://i.ytimg.com/vi/IcTMxC_k57A/maxresdefault_live.jpg",
    "changedAt": "2026-11-18T06:50:47+00:00",
-   "same": 96,
+   "same": 97,
    "etag": "\"1792570822\"",
    "wide": true,
    "static": true
   },
   "rovaniemi": {
-   "fetchedAt": "2026-12-22T01:48:05+00:00",
+   "fetchedAt": "2026-12-22T08:01:55+00:00",
    "changes": 23,
    "hash": "54505b0aa89e",
    "url": "https://i.ytimg.com/vi/Cp4RRAEgpeU/maxresdefault_live.jpg",
@@ -1887,139 +1887,139 @@
    "error": true
   },
   "sapporo-odori": {
-   "fetchedAt": "2026-12-22T01:48:05+00:00",
+   "fetchedAt": "2026-12-22T08:01:55+00:00",
    "changes": 0,
    "hash": "a178ee7ba6c6",
    "url": "https://i.ytimg.com/vi/RBHsITnIoI0/maxresdefault_live.jpg",
    "changedAt": "2026-11-18T06:50:47+00:00",
-   "same": 96,
+   "same": 97,
    "etag": "\"1756715643\"",
    "wide": true,
    "static": true
   },
   "turku": {
-   "fetchedAt": "2026-12-22T01:48:05+00:00",
+   "fetchedAt": "2026-12-22T08:01:55+00:00",
    "changes": 0,
    "hash": "9d91232e53b3",
    "url": "https://i.ytimg.com/vi/KLQLeZ9vjt4/maxresdefault_live.jpg",
    "changedAt": "2026-11-18T06:50:47+00:00",
-   "same": 96,
+   "same": 97,
    "etag": "\"1773149437\"",
    "wide": true,
    "static": true
   },
   "kusatsu": {
-   "fetchedAt": "2026-12-22T01:48:05+00:00",
-   "changes": 96,
-   "hash": "a87cbfca8149",
+   "fetchedAt": "2026-12-22T08:01:55+00:00",
+   "changes": 97,
+   "hash": "4cfc9e207f55",
    "url": "https://i.ytimg.com/vi/caahuMvVxsw/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:05+00:00",
+   "changedAt": "2026-12-22T08:01:55+00:00",
    "same": 0,
-   "etag": "\"15869\"",
+   "etag": "\"15944\"",
    "wide": true,
    "static": false
   },
   "joensuu": {
-   "fetchedAt": "2026-12-22T01:48:05+00:00",
-   "changes": 96,
-   "hash": "bda6efb842bd",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
+   "changes": 97,
+   "hash": "2a74cb564622",
    "url": "https://i.ytimg.com/vi/yA4aFD0AjDs/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:05+00:00",
+   "changedAt": "2026-12-22T08:01:56+00:00",
    "same": 0,
-   "etag": "\"249527\"",
+   "etag": "\"249601\"",
    "wide": true,
    "static": false
   },
   "levi": {
-   "fetchedAt": "2026-12-22T01:48:05+00:00",
-   "changes": 96,
-   "hash": "a5f452c1046c",
+   "fetchedAt": "2026-12-22T08:01:55+00:00",
+   "changes": 97,
+   "hash": "3c3becf75cd1",
    "url": "https://i.ytimg.com/vi/EmoTKMm5sDI/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:05+00:00",
+   "changedAt": "2026-12-22T08:01:55+00:00",
    "same": 0,
-   "etag": "\"132693\"",
+   "etag": "\"132768\"",
    "wide": true,
    "static": false
   },
   "cologne": {
-   "fetchedAt": "2026-12-22T01:48:05+00:00",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
    "changes": 0,
    "hash": "1550ae7cda0e",
    "url": "https://i.ytimg.com/vi/u3pwYYYeDKE/hqdefault_live.jpg",
    "changedAt": "2026-11-18T06:50:48+00:00",
-   "same": 96,
+   "same": 97,
    "etag": "\"1793310490\"",
    "wide": false,
    "static": true
   },
   "bremen": {
-   "fetchedAt": "2026-12-22T01:48:05+00:00",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
    "changes": 0,
    "hash": "84cd48ca7a6d",
    "url": "https://i.ytimg.com/vi/SsyiWrkUjy4/maxresdefault_live.jpg",
    "changedAt": "2026-11-18T06:50:48+00:00",
-   "same": 96,
+   "same": 97,
    "etag": "\"1756461742\"",
    "wide": true,
    "static": true
   },
   "munich": {
-   "fetchedAt": "2026-12-22T01:48:05+00:00",
-   "changes": 96,
-   "hash": "0bd38b32ef9e",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
+   "changes": 97,
+   "hash": "903107425eaf",
    "url": "https://i.ytimg.com/vi/VAS9A0LRGHA/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:05+00:00",
+   "changedAt": "2026-12-22T08:01:56+00:00",
    "same": 0,
-   "etag": "\"20420\"",
+   "etag": "\"20494\"",
    "wide": true,
    "static": false
   },
   "hildesheim": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
-   "changes": 96,
-   "hash": "2bc025a20a4e",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
+   "changes": 97,
+   "hash": "6f8e8cd96c20",
    "url": "https://i.ytimg.com/vi/671yJ4jELFg/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:06+00:00",
+   "changedAt": "2026-12-22T08:01:56+00:00",
    "same": 0,
-   "etag": "\"69277\"",
+   "etag": "\"69352\"",
    "wide": true,
    "static": false
   },
   "sint-niklaas": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
-   "changes": 94,
-   "hash": "c7e96fbecd6c",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
+   "changes": 95,
+   "hash": "60de3e9b6b19",
    "url": "https://i.ytimg.com/vi/7gOLLJGudNo/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:06+00:00",
+   "changedAt": "2026-12-22T08:01:56+00:00",
    "same": 0,
-   "etag": "\"150961\"",
+   "etag": "\"151036\"",
    "wide": true,
    "static": false
   },
   "sittard": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
-   "changes": 96,
-   "hash": "4474b68903f2",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
+   "changes": 97,
+   "hash": "ea13f89971cf",
    "url": "https://i.ytimg.com/vi/GvPyyntKyCY/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:06+00:00",
+   "changedAt": "2026-12-22T08:01:56+00:00",
    "same": 0,
-   "etag": "\"181161\"",
+   "etag": "\"181383\"",
    "wide": true,
    "static": false
   },
   "badenbaden": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
-   "changes": 96,
-   "hash": "1e78ec353fec",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
+   "changes": 97,
+   "hash": "334fe86d2438",
    "url": "https://i.ytimg.com/vi/JBKs0WYlbHQ/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:06+00:00",
+   "changedAt": "2026-12-22T08:01:56+00:00",
    "same": 0,
-   "etag": "\"246230\"",
+   "etag": "\"246306\"",
    "wide": true,
    "static": false
   },
   "munster-fr": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
    "changes": 38,
    "hash": "ab4cc2f5f0e7",
    "url": "https://i.ytimg.com/vi/Uf4RBbIvbFQ/maxresdefault_live.jpg",
@@ -2031,255 +2031,255 @@
    "error": true
   },
   "luzern": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
    "changes": 0,
    "hash": "dd69514ebe86",
    "url": "https://i.ytimg.com/vi/QIt1FaDMnQc/maxresdefault_live.jpg",
    "changedAt": "2026-11-18T06:50:48+00:00",
-   "same": 96,
+   "same": 97,
    "etag": "\"1686492888\"",
    "wide": true,
    "static": true
   },
   "prague": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
-   "changes": 96,
-   "hash": "bc1ace67bd84",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
+   "changes": 97,
+   "hash": "527d6e6e34b3",
    "url": "https://i.ytimg.com/vi/kvYMIaXclIE/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:06+00:00",
+   "changedAt": "2026-12-22T08:01:56+00:00",
    "same": 0,
-   "etag": "\"23853\"",
+   "etag": "\"23929\"",
    "wide": true,
    "static": false
   },
   "stmoritz": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
-   "changes": 96,
-   "hash": "2c92cef50507",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
+   "changes": 97,
+   "hash": "eb9304354972",
    "url": "https://i.ytimg.com/vi/9b5evZuY47c/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:06+00:00",
+   "changedAt": "2026-12-22T08:01:56+00:00",
    "same": 0,
-   "etag": "\"42063\"",
+   "etag": "\"42138\"",
    "wide": true,
    "static": false
   },
   "kranjska": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
-   "changes": 96,
-   "hash": "3595bcc94e44",
+   "fetchedAt": "2026-12-22T08:01:57+00:00",
+   "changes": 97,
+   "hash": "4875ca9e77d2",
    "url": "https://i.ytimg.com/vi/-Huu1iNTpfk/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:06+00:00",
+   "changedAt": "2026-12-22T08:01:57+00:00",
    "same": 0,
-   "etag": "\"197326\"",
+   "etag": "\"197401\"",
    "wide": true,
    "static": false
   },
   "basel": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
-   "changes": 96,
-   "hash": "c481254a0a2d",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
+   "changes": 97,
+   "hash": "7e719e6454fb",
    "url": "https://i.ytimg.com/vi/jtLh8BdmHUU/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:06+00:00",
+   "changedAt": "2026-12-22T08:01:56+00:00",
    "same": 0,
-   "etag": "\"247592\"",
+   "etag": "\"247667\"",
    "wide": true,
    "static": false
   },
   "amsterdam": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
    "changes": 0,
    "hash": "0dc2f0a9b7ff",
    "url": "https://i.ytimg.com/vi/Gd9d4q6WvUY/maxresdefault_live.jpg",
    "changedAt": "2026-11-18T06:50:48+00:00",
-   "same": 96,
+   "same": 97,
    "etag": "\"1704987713\"",
    "wide": true,
    "static": true
   },
   "groningen": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
    "changes": 1,
    "hash": "b8082d11fdaf",
    "url": "https://i.ytimg.com/vi/ZjfFGJlkjmE/maxresdefault_live.jpg",
    "changedAt": "2026-12-03T18:31:13+00:00",
-   "same": 52,
+   "same": 53,
    "etag": "\"1796310996\"",
    "wide": true,
    "static": true
   },
   "tallinn": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
    "changes": 0,
    "hash": "578d6ce3bdfd",
    "url": "https://i.ytimg.com/vi/VhVgZi2lGv0/maxresdefault_live.jpg",
    "changedAt": "2026-11-18T06:50:48+00:00",
-   "same": 96,
+   "same": 97,
    "etag": "\"1700651781\"",
    "wide": true,
    "static": true
   },
   "dublin": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
    "changes": 0,
    "hash": "83fa256cb87b",
    "url": "https://i.ytimg.com/vi/3nyPER2kzqk/maxresdefault_live.jpg",
    "changedAt": "2026-11-18T06:50:48+00:00",
-   "same": 96,
+   "same": 97,
    "etag": "\"1772280392\"",
    "wide": true,
    "static": true
   },
   "oudenaarde": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
-   "changes": 96,
-   "hash": "7f0fb8763d77",
+   "fetchedAt": "2026-12-22T08:01:57+00:00",
+   "changes": 97,
+   "hash": "2952806bbb38",
    "url": "https://i.ytimg.com/vi/TTrzSdVej30/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:06+00:00",
+   "changedAt": "2026-12-22T08:01:57+00:00",
    "same": 0,
-   "etag": "\"247772\"",
+   "etag": "\"247847\"",
    "wide": true,
    "static": false
   },
   "whistler": {
-   "fetchedAt": "2026-12-22T01:48:07+00:00",
-   "changes": 96,
-   "hash": "928590fe8770",
+   "fetchedAt": "2026-12-22T08:01:57+00:00",
+   "changes": 97,
+   "hash": "5db6d9803895",
    "url": "https://i.ytimg.com/vi/IEhDUXECe_k/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:07+00:00",
+   "changedAt": "2026-12-22T08:01:57+00:00",
    "same": 0,
-   "etag": "\"247375\"",
+   "etag": "\"247450\"",
    "wide": true,
    "static": false
   },
   "canmore": {
-   "fetchedAt": "2026-12-22T01:48:07+00:00",
-   "changes": 96,
-   "hash": "e7e628b05632",
+   "fetchedAt": "2026-12-22T08:01:57+00:00",
+   "changes": 97,
+   "hash": "edca0ef1d6c8",
    "url": "https://i.ytimg.com/vi/_0wPODlF9wU/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:07+00:00",
+   "changedAt": "2026-12-22T08:01:57+00:00",
    "same": 0,
-   "etag": "\"247379\"",
+   "etag": "\"247455\"",
    "wide": true,
    "static": false
   },
   "nyc": {
-   "fetchedAt": "2026-12-22T01:48:07+00:00",
+   "fetchedAt": "2026-12-22T08:01:57+00:00",
    "changes": 0,
    "hash": "4e55c749760f",
    "url": "https://i.ytimg.com/vi/VGnFLdQW39A/maxresdefault_live.jpg",
    "changedAt": "2026-11-18T06:50:49+00:00",
-   "same": 96,
+   "same": 97,
    "etag": "\"1759177136\"",
    "wide": true,
    "static": true
   },
   "newburyport": {
-   "fetchedAt": "2026-12-22T01:48:07+00:00",
-   "changes": 96,
-   "hash": "c3ce10f0e174",
+   "fetchedAt": "2026-12-22T08:01:57+00:00",
+   "changes": 97,
+   "hash": "001cc613aa84",
    "url": "https://i.ytimg.com/vi/VsuSbXPN93o/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:07+00:00",
+   "changedAt": "2026-12-22T08:01:57+00:00",
    "same": 0,
-   "etag": "\"241908\"",
+   "etag": "\"241983\"",
    "wide": true,
    "static": false
   },
   "bryant-park": {
-   "fetchedAt": "2026-12-22T01:48:07+00:00",
+   "fetchedAt": "2026-12-22T08:01:57+00:00",
    "changes": 0,
    "hash": "8c225ec085b8",
    "url": "https://i.ytimg.com/vi/huYIgYbYQgM/maxresdefault_live.jpg",
    "changedAt": "2026-11-18T06:50:49+00:00",
-   "same": 96,
+   "same": 97,
    "etag": "\"1793195658\"",
    "wide": true,
    "static": true
   },
   "worldcam-relay": {
-   "fetchedAt": "2026-12-22T01:48:07+00:00",
+   "fetchedAt": "2026-12-22T08:01:57+00:00",
    "changes": 0,
    "hash": "afa2837eaeaf",
    "url": "https://i.ytimg.com/vi/HuP9HDzVJi8/maxresdefault_live.jpg",
    "changedAt": "2026-11-18T06:50:49+00:00",
-   "same": 96,
+   "same": 97,
    "etag": "\"1792365328\"",
    "wide": true,
    "static": true
   },
   "collingwood": {
-   "fetchedAt": "2026-12-22T01:48:07+00:00",
-   "changes": 96,
-   "hash": "b504c59ad0ae",
+   "fetchedAt": "2026-12-22T08:01:57+00:00",
+   "changes": 97,
+   "hash": "f04cbe68427c",
    "url": "https://i.ytimg.com/vi/EPKWu223XEg/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:07+00:00",
+   "changedAt": "2026-12-22T08:01:57+00:00",
    "same": 0,
-   "etag": "\"251499\"",
+   "etag": "\"251574\"",
    "wide": true,
    "static": false
   },
   "trap-paris": {
-   "fetchedAt": "2026-12-22T01:48:07+00:00",
+   "fetchedAt": "2026-12-22T08:01:57+00:00",
    "changes": 0,
    "hash": "84fe4aec9574",
    "url": "https://i.ytimg.com/vi/lBmk_v-mLp4/maxresdefault_live.jpg",
    "changedAt": "2026-11-18T06:50:49+00:00",
-   "same": 96,
+   "same": 97,
    "etag": "\"1764349709\"",
    "wide": true,
    "static": true
   },
   "boyne-city": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
    "changes": 76,
    "hash": "7b6c6ba79df7",
    "url": "https://i.ytimg.com/vi/44PAH-xI-uM/maxresdefault_live.jpg",
    "changedAt": "2026-12-20T16:13:26+00:00",
-   "same": 6,
+   "same": 7,
    "etag": "\"105521\"",
    "wide": true,
    "static": true
   },
   "sturgis": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
-   "changes": 82,
-   "hash": "d7d4acd6f58c",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
+   "changes": 83,
+   "hash": "962c0526dfad",
    "url": "https://i.ytimg.com/vi/uu82CI54eJU/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:06+00:00",
+   "changedAt": "2026-12-22T08:01:56+00:00",
    "same": 0,
-   "etag": "\"294918\"",
+   "etag": "\"294991\"",
    "wide": true,
    "static": false
   },
   "gramado": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
+   "fetchedAt": "2026-12-22T08:01:56+00:00",
    "changes": 0,
    "hash": "f7ef39f79218",
    "url": "https://i.ytimg.com/vi/0tMTEejJwhc/hqdefault_live.jpg",
    "changedAt": "2026-11-22T10:17:07+00:00",
-   "same": 82,
+   "same": 83,
    "etag": "\"1791903182\"",
    "wide": false,
    "static": true
   },
   "jackson": {
-   "fetchedAt": "2026-12-22T01:48:06+00:00",
+   "fetchedAt": "2026-12-22T08:01:57+00:00",
    "changes": 0,
    "hash": "c30a5d6b3103",
    "url": "https://i.ytimg.com/vi/DoUOrTJbIu4/maxresdefault_live.jpg",
    "changedAt": "2026-11-26T14:27:37+00:00",
-   "same": 69,
+   "same": 70,
    "etag": "\"1689138553\"",
    "wide": true,
    "static": true
   },
   "seoul-plaza": {
-   "fetchedAt": "2026-12-22T01:48:05+00:00",
-   "changes": 28,
-   "hash": "e37873a450fa",
+   "fetchedAt": "2026-12-22T08:01:55+00:00",
+   "changes": 29,
+   "hash": "276b92ac458e",
    "url": "https://i.ytimg.com/vi/kXBzruPvoUk/maxresdefault_live.jpg",
-   "changedAt": "2026-12-22T01:48:05+00:00",
+   "changedAt": "2026-12-22T08:01:55+00:00",
    "same": 0,
-   "etag": "\"14121\"",
+   "etag": "\"14196\"",
    "wide": true,
    "static": false
   }
@@ -2312,19 +2312,19 @@
    "level": "none",
    "text": "",
    "cover": "model",
-   "depthCm": 22.0,
+   "depthCm": 21.0,
    "model": false,
    "obs": null,
    "screen": null,
    "eye": null
   },
   "rovaniemi": {
-   "level": "likely",
-   "text": "공항(EFRO, 2km)에서 눈을 관측했어요",
+   "level": "none",
+   "text": "",
    "cover": "model",
    "depthCm": 27.0,
    "model": false,
-   "obs": true,
+   "obs": false,
    "screen": null,
    "eye": null
   },
@@ -2352,7 +2352,7 @@
    "level": "none",
    "text": "",
    "cover": "model",
-   "depthCm": 14.0,
+   "depthCm": 13.0,
    "model": false,
    "obs": false,
    "screen": null,
@@ -2504,7 +2504,7 @@
    "cover": null,
    "depthCm": 0,
    "model": false,
-   "obs": null,
+   "obs": false,
    "screen": null,
    "eye": null
   },
@@ -2532,7 +2532,7 @@
    "level": "none",
    "text": "",
    "cover": "model",
-   "depthCm": 46.0,
+   "depthCm": 45.0,
    "model": false,
    "obs": false,
    "screen": null,
@@ -2559,11 +2559,11 @@
    "eye": null
   },
   "kranjska": {
-   "level": "none",
-   "text": "",
+   "level": "disputed",
+   "text": "예보는 눈인데 공항 관측은 눈이 아니에요",
    "cover": "model",
-   "depthCm": 3.0,
-   "model": false,
+   "depthCm": 2.0,
+   "model": true,
    "obs": false,
    "screen": null,
    "eye": null
@@ -2644,7 +2644,7 @@
    "cover": "model",
    "depthCm": 1.0,
    "model": false,
-   "obs": false,
+   "obs": null,
    "screen": null,
    "eye": null
   },
@@ -2709,12 +2709,12 @@
    "eye": null
   },
   "rovaniemi-walk": {
-   "level": "likely",
-   "text": "공항(EFRO, 2km)에서 눈을 관측했어요",
+   "level": "none",
+   "text": "",
    "cover": "model",
    "depthCm": 27.0,
    "model": false,
-   "obs": true,
+   "obs": false,
    "screen": null,
    "eye": null
   },
@@ -2780,6 +2780,30 @@
   }
  },
  "events": [
+  {
+   "camId": "rovaniemi-walk",
+   "city": "로바니에미",
+   "at": "2026-12-22T08:01:57+00:00",
+   "from": "likely",
+   "level": "none",
+   "text": ""
+  },
+  {
+   "camId": "kranjska",
+   "city": "크란스카고라",
+   "at": "2026-12-22T08:01:57+00:00",
+   "from": "none",
+   "level": "disputed",
+   "text": "예보는 눈인데 공항 관측은 눈이 아니에요"
+  },
+  {
+   "camId": "rovaniemi",
+   "city": "로바니에미",
+   "at": "2026-12-22T08:01:57+00:00",
+   "from": "likely",
+   "level": "none",
+   "text": ""
+  },
   {
    "camId": "levi",
    "city": "레비",
@@ -3075,35 +3099,11 @@
    "from": "likely",
    "level": "none",
    "text": ""
-  },
-  {
-   "camId": "boyne-city",
-   "city": "보인 시티",
-   "at": "2026-12-20T00:47:11+00:00",
-   "from": "confirmed",
-   "level": "none",
-   "text": ""
-  },
-  {
-   "camId": "rovaniemi",
-   "city": "로바니에미",
-   "at": "2026-12-20T00:47:11+00:00",
-   "from": "likely",
-   "level": "none",
-   "text": ""
-  },
-  {
-   "camId": "kusatsu",
-   "city": "구사쓰",
-   "at": "2026-12-20T00:47:11+00:00",
-   "from": "none",
-   "level": "likely",
-   "text": "예보로는 눈이 오고 있어요 (다른 근거는 아직 없음)"
   }
  ],
  "blockedUntil": 0.0,
  "weatherNote": {
-  "at": "2026-12-22T01:48:05+00:00",
+  "at": "2026-12-22T08:01:53+00:00",
   "errors": []
  }
 }
