@@ -8,7 +8,7 @@
   window.__mexLang = lang;
 
   var D = {
-    "오늘도 캐럴 한 곡, 마음은 늘 크리스마스": "One carol a day, Christmas all year", "캐럴만 듣는 남자": "The Carol Listener", "에브리데이 크리스마스": "Everyday Christmas",
+    "오늘도 캐럴 한 곡, 마음은 늘 크리스마스": "One carol a day, Christmas all year", "캐럴만 듣는 남자": "Carol Listener", "에브리데이 크리스마스": "Everyday Christmas",
     "홈": "Home", "뮤직 (Music)": "Music", "즐길거리 (Play)": "Play", "스토리 (Story)": "Stories", "검색": "Search",
     "오늘의 캐럴": "Today's Carol", "플레이리스트": "Playlist", "크리스마스 영화": "Christmas Movies", "겨울 게임": "Winter Games", "크리스마스 소식": "Christmas News", "알쓸신잡": "Trivia", "여행": "Travel",
     "오늘도 캐럴 한 곡,": "One carol a day,", "마음은 늘 크리스마스": "Christmas in your heart", "12월이 아니어도 괜찮아요.": "It doesn't have to be December.", "캐럴 한 곡이면 크리스마스가 됩니다.": "One carol makes it Christmas.", "오늘의 캐럴 듣기": "Play today's carol",
@@ -57,7 +57,7 @@
     btn.textContent = lang === "en" ? "한국어" : "English";
     btn.setAttribute("aria-label", lang === "en" ? "한국어로 보기" : "View in English");
     var css = document.createElement("style");
-    css.textContent = "#mexLangBtn{position:fixed;right:16px;top:52px;z-index:9000;background:#4a0e17;color:#f5ecd9;border:1px solid #cfa874;border-radius:18px;padding:7px 14px;font:600 13px sans-serif;cursor:pointer}@media (max-width:768px){#mexLangBtn{top:auto;bottom:96px;right:10px;padding:6px 11px;font-size:12px}}";
+    css.textContent = "#mexLangBtn{position:fixed;right:16px;top:52px;z-index:9000;background:#4a0e17;color:#f5ecd9;border:1px solid #cfa874;border-radius:18px;padding:7px 14px;font:600 13px sans-serif;cursor:pointer}@media (max-width:768px){#mexLangBtn{top:auto;bottom:124px;right:10px;padding:6px 11px;font-size:12px}}";
     document.head.appendChild(css);
     btn.addEventListener("click", function () {
       try { localStorage.setItem("mex-lang", lang === "en" ? "ko" : "en"); } catch (e) {}
