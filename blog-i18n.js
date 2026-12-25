@@ -42,12 +42,12 @@
     }
   }
 
-  /* 관제실도 같은 언어로 연다 (뒤로가기 기록이 늘지 않게 replace) */
+  /* 관제실도 같은 언어로 연다 (창이 붙자마자 주소를 바꾼다) */
   function frames() {
     document.querySelectorAll('iframe[src^="https://syk1792.github.io/snow-watch/"]').forEach(function (f) {
       if (f.dataset.mexLang) return;
       f.dataset.mexLang = "1";
-      f.contentWindow.location.replace("https://syk1792.github.io/snow-watch/?lang=" + lang);
+      f.src = "https://syk1792.github.io/snow-watch/?lang=" + lang;   // 아직 불러오기 전이라 기록이 늘지 않는다
     });
   }
 
