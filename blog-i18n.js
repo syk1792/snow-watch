@@ -176,12 +176,27 @@
 "크리스마스 덕후가 블로그를 개설합니다.": "A Christmas Fan Opens a Blog"
 };
   /* TITLES END */
+  /* EXTRA */
+  var X = {
+"캐럴을 사랑하는 평범한 남자. 좋아하는 캐럴과 일상 속 따뜻한 순간들을 기록합니다.": "An ordinary man who loves carols, writing about favorite songs and warm everyday moments.",
+"🎵 12월이 아니어도 캐럴 한 곡으로 크리스마스를 즐기는 블로그입니다. 캐럴과 크리스마스 풍습의 유래, 명소·마켓·영화·라이브캠까지 일상 속 연말의 설렘을 나눌 이야기를 모읍니다.": "🎵 A blog that enjoys Christmas with a carol, even outside December: carols, traditions, markets, movies and live cams.",
+"2026크리스마스": "Christmas 2026",
+"냇 킹 콜": "Nat King Cole",
+"독일": "Germany",
+"러브 액츄얼리": "Love Actually",
+"차이콥스키": "Tchaikovsky"
+};
   function tr(s) {
     var t = s.trim(); if (!t || !/[가-힣✕]/.test(t)) return s;
     if (Object.prototype.hasOwnProperty.call(D, t)) return s.replace(t, D[t]);
     var m = t.match(/^지금 방송 중 (\d+)곳 · (?:눈 오는 곳 (\d+)곳 ❄|눈은 아직 없어요)$/);
     if (m) return s.replace(t, m[1] + " live now · " + (m[2] ? "snow at " + m[2] + " ❄" : "no snow yet"));
     var k = t.replace(/\s+/g, " ");
+    if (Object.prototype.hasOwnProperty.call(X, k)) return s.replace(t, X[k]);
+    var m = k.match(/^(\S+ )?(\d{4})년 (\d{1,2})월 (\d{1,2})일$/);
+    if (m) return s.replace(t, (m[1] || "") + "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ")[m[3] - 1] + " " + (+m[4]) + ", " + m[2]);
+    m = k.match(/^(\S+ )?최신 글 (\d+)개$/);
+    if (m) return s.replace(t, (m[1] || "") + "Latest " + m[2] + " posts");
     if (Object.prototype.hasOwnProperty.call(T, k)) return s.replace(t, T[k]);
     return s;
   }
@@ -210,7 +225,7 @@
     btn.textContent = lang === "en" ? "한국어" : "English";
     btn.setAttribute("aria-label", lang === "en" ? "한국어로 보기" : "View in English");
     var css = document.createElement("style");
-    css.textContent = "#mexLangBtn{position:fixed;right:16px;top:52px;z-index:9000;background:#4a0e17;color:#f5ecd9;border:1px solid #cfa874;border-radius:18px;padding:7px 14px;font:600 13px sans-serif;cursor:pointer}.mex-latest-excerpt{display:" + (lang === "en" ? "none" : "block") + "}@media (max-width:768px){#mexLangBtn{top:auto;bottom:124px;right:10px;padding:6px 11px;font-size:12px}}";
+    css.textContent = "#mexLangBtn{position:fixed;right:16px;top:52px;z-index:9000;background:#4a0e17;color:#f5ecd9;border:1px solid #cfa874;border-radius:18px;padding:7px 14px;font:600 13px sans-serif;cursor:pointer}" + (lang === "en" ? ".mex-latest-excerpt{display:none !important}" : "") + "@media (max-width:768px){#mexLangBtn{top:auto;bottom:124px;right:10px;padding:6px 11px;font-size:12px}}";
     document.head.appendChild(css);
     btn.addEventListener("click", function () {
       try { localStorage.setItem("mex-lang", lang === "en" ? "ko" : "en"); } catch (e) {}
