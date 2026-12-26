@@ -173,7 +173,8 @@
 "연말의 설렘을 미리 느끼세요! 용마루길 크리스마스 축제": "Yongmaru-gil Christmas Festival",
 "록펠러 센터 크리스마스 트리의 역사와 2024 점등식 정보를 알려드릴게요": "The Rockefeller Center Tree: History and the 2024 Lighting",
 "2024 더현대 서울 크리스마스 테마: '움직이는 대극장' 예약 방법 및 정보": "The Hyundai Seoul Christmas 2024: How to Reserve",
-"크리스마스 덕후가 블로그를 개설합니다.": "A Christmas Fan Opens a Blog"
+"크리스마스 덕후가 블로그를 개설합니다.": "A Christmas Fan Opens a Blog",
+"레번워스 크리스마스 마을, 기차가 떠난 산골이 불빛 명소가 된 사연": "Leavenworth Christmas Village: How a Town the Railroad Left Behind Became a Village of Lights"
 };
   /* TITLES END */
   /* EXTRA */
